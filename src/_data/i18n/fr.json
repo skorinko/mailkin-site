@@ -338,7 +338,7 @@
       ],
       [
         "Fonctionne-t-il hors ligne ?",
-        "Oui. macOS télécharge une seule fois depuis Apple chaque langue que vous choisissez. Ensuite, la traduction fonctionne sans connexion Internet."
+        "Oui. macOS télécharge une seule fois depuis Apple chaque langue que vous choisissez. Ensuite, la traduction fonctionne sans connexion Internet. Une exception : un e-mail avec pièces jointes que Mail n’a pas conservé en entier sur votre Mac reste dans sa langue d’origine jusqu’à ce que vous soyez de nouveau en ligne."
       ],
       [
         "Mailkin modifie-t-il les e-mails de ma boîte ?",
@@ -355,6 +355,14 @@
       [
         "Puis-je ne pas traduire certains e-mails ou expéditeurs ?",
         "Oui. Avec Options dans le bandeau d’un e-mail, choisissez de toujours ou de ne jamais traduire cet e-mail ou cet expéditeur, et décidez pour chaque langue si Mailkin traduit automatiquement, seulement sur demande, ou jamais."
+      ],
+      [
+        "Pourquoi les e-mails avec pièces jointes s’ouvrent-ils plus lentement avec Mailkin ?",
+        "Pour transmettre un e-mail avec pièces jointes à une extension comme Mailkin, Apple Mail télécharge à nouveau l’e-mail entier depuis votre serveur à chaque ouverture, même s’il en a déjà une copie. Avec de petites pièces jointes, vous ne le remarquerez pas. Avec des pièces jointes volumineuses ou une connexion lente, l’ouverture peut prendre quelques secondes. Les e-mails sans pièces jointes ne sont pas concernés. Mail fonctionne ainsi avec toute extension de ce type ; Mailkin lui-même termine en une fraction de seconde."
+      ],
+      [
+        "Mailkin ne traduit plus après une mise à jour. Que faire ?",
+        "Quittez Mail et rouvrez-le. Si Mailkin est mis à jour pendant que Mail est ouvert, Mail cesse de l’utiliser jusqu’à son redémarrage, même s’il affiche toujours Mailkin comme activé. Mailkin vous le rappelle quand cela arrive. S’il a été mis à jour alors qu’il était fermé, vous verrez le rappel à la prochaine ouverture de Mailkin."
       ],
       [
         "Combien coûte Mailkin ?",

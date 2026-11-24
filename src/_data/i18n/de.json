@@ -338,7 +338,7 @@
       ],
       [
         "Funktioniert es offline?",
-        "Ja. macOS lädt jede ausgewählte Sprache einmalig von Apple. Danach funktioniert die Übersetzung ohne Internetverbindung."
+        "Ja. macOS lädt jede ausgewählte Sprache einmalig von Apple. Danach funktioniert die Übersetzung ohne Internetverbindung. Eine Ausnahme: Eine E-Mail mit Anhängen, die Mail nicht vollständig auf Ihrem Mac gespeichert hat, bleibt in der Originalsprache, bis Sie wieder online sind."
       ],
       [
         "Verändert Mailkin die E-Mails in meinem Postfach?",
@@ -355,6 +355,14 @@
       [
         "Kann ich die Übersetzung für manche E-Mails oder Absender abschalten?",
         "Ja. Legen Sie über „Optionen“ im Banner einer E-Mail fest, ob diese E-Mail oder dieser Absender immer oder nie übersetzt wird, und bestimmen Sie für jede Sprache, ob Mailkin automatisch übersetzt, nur auf Wunsch oder nie."
+      ],
+      [
+        "Warum öffnen sich E-Mails mit Anhängen mit Mailkin langsamer?",
+        "Um eine E-Mail mit Anhängen an eine Erweiterung wie Mailkin zu übergeben, lädt Apple Mail die ganze E-Mail bei jedem Öffnen erneut von Ihrem Mailserver, obwohl bereits eine Kopie vorhanden ist. Bei kleinen Anhängen merken Sie das nicht. Bei großen Anhängen oder einer langsamen Verbindung kann das Öffnen einige Sekunden dauern. E-Mails ohne Anhänge sind nicht betroffen. So arbeitet Mail mit jeder Erweiterung dieser Art; Mailkin selbst ist in Sekundenbruchteilen fertig."
+      ],
+      [
+        "Mailkin übersetzt nach einem Update nicht mehr. Was tun?",
+        "Beenden Sie Mail und öffnen Sie es erneut. Wird Mailkin aktualisiert, während Mail geöffnet ist, verwendet Mail es erst nach einem Neustart wieder, obwohl Mailkin weiterhin als aktiviert angezeigt wird. Mailkin erinnert Sie daran, wenn das passiert. Wurde es aktualisiert, während es geschlossen war, sehen Sie die Erinnerung beim nächsten Öffnen von Mailkin."
       ],
       [
         "Was kostet Mailkin?",
