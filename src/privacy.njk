@@ -2,11 +2,11 @@
 permalink: /privacy/
 pageKey: privacy
 title: "Mailkin Privacy Policy"
-description: "Mailkin's privacy policy: emails are translated on your Mac and no data is collected."
+description: "Mailkin's privacy policy: emails are translated on your Mac and never collected; anonymous usage statistics can be turned off."
 ---
 <article class="doc">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 19, 2026</p>
+  <p class="updated">Last updated: November 28, 2026</p>
 
   <p>Mailkin is a Mac app that translates emails inside Mail. It is built so that your emails and your data stay on your Mac.</p>
 
@@ -14,7 +14,7 @@ description: "Mailkin's privacy policy: emails are translated on your Mac and no
   <ul>
     <li>Mailkin does not collect your emails, your name or anything you type, and never shares data with advertisers.</li>
     <li>Your emails are translated on your Mac and are never sent to us or to anyone else.</li>
-    <li>There is no account and no advertising. The mailkin.app version sends an anonymous "app opened" signal at most once a day, which you can turn off. The App Store version sends nothing.</li>
+    <li>There is no account and no advertising. Mailkin sends anonymous usage statistics (which screens and settings are used, and how many emails were translated, never what they say), which you can turn off in its settings.</li>
     <li>mailkin.app counts visits without cookies, to learn which links bring visitors.</li>
     <li>If you buy on mailkin.app, Paddle processes the payment and we receive your name and email to send your license key.</li>
   </ul>
@@ -39,10 +39,23 @@ description: "Mailkin's privacy policy: emails are translated on your Mac and no
   <h2>Update checks (mailkin.app version)</h2>
   <p>The version downloaded from mailkin.app checks for updates by downloading a list of releases from mailkin.app, like loading a web page. The request includes your IP address and the app's version, as any web request does. It doesn't include your emails, settings or license. You can turn automatic checks off in the update prompt. The App Store version is updated by the App Store.</p>
 
-  <h2>Anonymous usage statistics (mailkin.app version)</h2>
-  <p>So we know how many people use Mailkin, the version downloaded from mailkin.app sends a short message to mailkin.app when it is first opened, and at most once a day after that. It contains a random ID created on your Mac (not linked to your name, email or license), the app and macOS versions, and whether the app is unlocked. It never contains your emails, settings or anything you type. Your approximate location (country and city) is taken from the connection; your IP address is not stored.</p>
-  <p>To tell which website or ad led to a download, mailkin.app keeps, for up to 48 hours, a code derived from the downloading network's IP address with a secret that changes every day, together with the link the download came from. If the app's first message comes from the same network, it is credited to that link. The code can't be turned back into an IP address and is deleted after 48 hours.</p>
-  <p>You can turn this off in Mailkin's settings with "Share anonymous usage statistics". The App Store version sends no usage statistics.</p>
+  <h2>Anonymous usage statistics</h2>
+  <p>So we know how many people use Mailkin and which parts of it work for them, both the App Store version and the version downloaded from mailkin.app send anonymous usage statistics to mailkin.app. Every message contains:</p>
+  <ul>
+    <li>a random ID created on your Mac when Mailkin is first opened, not linked to your name, email address, Apple Account or license;</li>
+    <li>the Mailkin and macOS versions, where Mailkin was installed from (App Store or mailkin.app), and whether it is unlocked.</li>
+  </ul>
+  <p>Mailkin sends a short message when it is first opened, and at most once a day after that. It also records what you do in the app, and sends it in batches:</p>
+  <ul>
+    <li>the setup steps you reach or skip, and whether Mail ran Mailkin and the sample email was translated;</li>
+    <li>the settings you change (for example translation on or off, the language emails are translated into, how each language is handled, banner options), and which languages you add, remove or download, by their language code;</li>
+    <li>opening Check Setup and which problems it found, the fixes you click (such as restarting Mail), and the result of the test in Mail;</li>
+    <li>opening the unlock screen and whether a purchase, a restore or a license key worked (never the key itself or any payment details); in the mailkin.app version, also checking for updates;</li>
+    <li>once a day, counts from Mailkin's extension in Mail: how many emails were translated, how many were left untranslated because the free translations are used up or the translation failed, and how often Mail didn't wait for Mailkin because the Mac was busy.</li>
+  </ul>
+  <p>The statistics never contain your emails or anything about them (text, subject, sender, recipients or language), your contacts, your per-sender choices, or anything you type. The extension in Mail doesn't connect to the internet: it only keeps these counts on your Mac, and the app sends them. Your approximate location (country and city) is taken from the connection; your IP address is not stored. The statistics are processed for us by <a href="https://posthog.com/privacy">PostHog</a> in the EU.</p>
+  <p>To tell which website or ad led to a download, mailkin.app keeps, for up to 48 hours, a code derived from the downloading network's IP address with a secret that changes every day, together with the link the download came from. If the first message from the mailkin.app version comes from the same network, it is credited to that link. The code can't be turned back into an IP address and is deleted after 48 hours. The App Store version is never matched to a download.</p>
+  <p>You can turn the statistics off in Mailkin's settings with "Share anonymous usage statistics". Mailkin then sends one last message saying they were turned off, deletes what it hadn't sent yet, and sends nothing more.</p>
 
   <h2>This website</h2>
   <p>mailkin.app uses no cookies and stores nothing in your browser. To learn which links bring visitors, it records the pages you view, where you came from (the referring site and campaign tags in the link) and clicks on the download, pricing and buy buttons. These statistics are processed for us by <a href="https://posthog.com/privacy">PostHog</a> in the EU. Your IP address is used to work out your approximate location and to count unique visitors per day, and is not kept in the statistics. The site runs through Cloudflare, which protects it and may process your IP address under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>. It is hosted on GitHub Pages, which may log visitors' IP addresses for security under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>. When you start a checkout, Paddle's checkout runs on this site and may set its own cookies.</p>
