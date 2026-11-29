@@ -1,12 +1,10 @@
 // Paddle checkout for /buy/.
-// Live runs only once LIVE has a token and price (after Paddle approves mailkin.app).
+// Live checkout on mailkin.app (Paddle approved the account and domain on 2026-11-29).
 // Sandbox runs on localhost or with ?sandbox in the URL; sandbox purchases issue test keys
 // that the real app does not accept.
 (function () {
-  // Live is ready but off: Paddle answers transaction_checkout_not_enabled until it approves
-  // the account. Then fill LIVE with token "live_3a65ae1bd0680dd040109a77e9b" and
-  // price "pri_01m7j46bf27ea972j30s565193", and bump ?v= in src/buy.njk.
-  var LIVE = { token: "", priceId: "" };
+  // Bump ?v= in src/buy.njk when this file changes.
+  var LIVE = { token: "live_3a65ae1bd0680dd040109a77e9b", priceId: "pri_01m7j46bf27ea972j30s565193" };
   var SANDBOX = { token: "test_c7d371fa18d912ce29e467dcd44", priceId: "pri_01m7gc7g25szscny07zt1n5cvf" };
 
   var params = new URLSearchParams(location.search);
