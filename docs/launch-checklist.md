@@ -31,7 +31,7 @@ Copy this block into each day below, or just do it alongside.
   - [x] Mastodon (@skorinko@mastodon.social)
   - [x] Bluesky (@skorinko.bsky.social)
   - [x] X (@skorinko)
-  - [ ] Indie Hackers
+  - [x] Indie Hackers
   - [ ] AlternativeTo
 - [x] LinkedIn: add Mailkin as a project/position.
 - [ ] Read and save the current self-promotion rules: r/macapps (flair, karma/account-age minimums, posting days), r/MacOS, r/apple (self-promo thread only), Product Hunt launch guidelines, Show HN guidelines. Note any minimum karma you need by 14 Dec.
