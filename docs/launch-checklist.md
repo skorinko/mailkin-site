@@ -63,6 +63,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] Rich Results test on the home page and FAQ.
 - [ ] Add the video to the press page and home page (ask Claude).
 - [ ] Write the technical post yourself, by hand, using `docs/drafts/building-a-mailkit-translator.md` only as a fact sheet (it will be linked from HN, where AI-written text gets called out). Add your languages and the Feedback Assistant number.
+- [ ] App Store Connect: upload 1.1.3 to the App Store, then submit the **App Launch** Featuring Nomination for 5 Jan 2027 (text in featuring-nomination.md).
 - [ ] Daily routine.
 
 ## Tue 8 Dec — Product Hunt draft and first directories
@@ -180,4 +181,5 @@ Copy this block into each day below, or just do it alongside.
 - [ ] **Until 10 Jan:** at least 2–3 genuine comments a week in r/apple, none about Mailkin (needed: 5+ in the past month, spread out).
 - [ ] **Sun 10 Jan 2027:** r/apple self-post about Mailkin (Sundays only; real description, not a bare link; see launch-kit.md › Reddit).
 - [ ] **From about 2 Feb 2027** (u/skorinko 60+ days, 200+ karma): r/macapps main-feed post, Lifetime flair, Trust: MAS. Earlier if Mailkin finishes top 3 in the December App Pile.
+- [ ] **When 1.2 has a release date** (2+ weeks ahead): submit the App Enhancements Featuring Nomination (featuring-nomination.md).
 - [ ] **Next hook:** ship outgoing-mail translation as 1.2 and announce it to everyone who covered or replied.
