@@ -133,6 +133,15 @@ Kept in [saved-replies.md](saved-replies.md): the macOS 26 requirement, turning 
 
   or, for the direct version, `Trust: Website, <your LinkedIn URL>, https://mailkin.app/privacy/` (the app is signed and notarized). Or skip the wait: a top-3 finish in December's App Pile also qualifies for the main feed (add 🥇/🥈/🥉 to the end of the title).
 
+**r/MacOS rules (read 4 Dec 2026).** Self-promotion only on **Saturdays (UTC)**, and only for apps on the Mac App Store (or established GitHub repos), so link the App Store page, not the DMG. No karma minimum is published, but a brand-new account may still be auto-filtered. No reposts. Planned for **Sat 19 Dec**. Post, rewritten in your own words:
+- **Title:** Mailkin: emails in other languages open already translated in Apple Mail (on-device, Mac App Store)
+- **Body:**
+  > Developer here. Mail on macOS can translate a selected sentence, but not a whole email, so I built a Mail extension that does it when you open the email. It uses Apple's on-device translation (macOS 26), keeps the layout, and nothing leaves the Mac. 25 languages, 30 emails free, then a one-time purchase.
+  >
+  > Mac App Store: https://apps.apple.com/app/id6835083704
+  >
+  > Happy to answer questions about how MailKit extensions work.
+
 **Answering existing threads** (r/applehelp, r/MacOS, r/expats, r/germany, r/japanlife, Apple Community) — only where someone asks how to translate email on a Mac; answer the question fully first:
 > On a Mac, Mail can translate selected text: select it, Control-click, choose Translate. It's one selection at a time in a pop-up. If you want whole emails translated automatically, there are Mail extensions for that. Disclosure: I make one, Mailkin (mailkin.app), which does it on-device. Outlook for Mac also has a built-in translator if you use Outlook.
 

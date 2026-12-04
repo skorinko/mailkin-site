@@ -35,7 +35,8 @@ Copy this block into each day below, or just do it alongside.
   - [x] AlternativeTo (alternativeto.net/user/skorinko)
 - [x] LinkedIn: add Mailkin as a project/position.
 - [x] r/macapps rules read: until u/skorinko is 60 days old with 200+ karma (about 2 Feb 2027), Mailkin goes only in the monthly App Pile megathread. Details in launch-kit.md › Reddit.
-- [ ] Read and save the current self-promotion rules: r/MacOS, r/apple (self-promo thread only), Product Hunt launch guidelines, Show HN guidelines. Note any minimum karma you need by 14 Dec.
+- [x] r/MacOS rules read: promotion only on Saturdays (UTC), Mac App Store apps only. Post planned for Sat 19 Dec.
+- [ ] Read and save the current self-promotion rules: r/apple (self-promo thread only), Product Hunt launch guidelines, Show HN guidelines. Note any minimum karma you need by 14 Dec.
 - [ ] Daily routine.
 
 ## Sat 5 Dec — demo video
@@ -160,11 +161,16 @@ Copy this block into each day below, or just do it alongside.
 - [ ] Comment-reply on Uneed/Peerlist listings.
 - [ ] Write down what worked: visitors, downloads, purchases per `utm_source` from PostHog.
 
+## Sat 19 Dec — r/MacOS (Saturday-only promotion)
+
+- [ ] Morning (UTC Saturday): r/MacOS post linking the **Mac App Store** page (sub rule: App Store apps only). Copy in launch-kit.md › Reddit, rewritten in your words.
+- [ ] Reply to comments through the day.
+
 ---
 
 ## After launch
 
-- [ ] **19 Dec – 4 Jan:** no new posts. Daily routine at a lighter pace, answer threads, collect user quotes (with permission).
+- [ ] **20 Dec – 4 Jan:** no new posts. Daily routine at a lighter pace, answer threads, collect user quotes (with permission).
 - [ ] **Tue 5 Jan:** press and YouTube follow-ups ("apps for your new Mac"), localized pitches that weren't ready, January follow-up email from press-contacts.md.
 - [ ] **Week of 5 Jan:** Indie Hackers retrospective with real numbers.
 - [ ] **From about 2 Feb 2027** (u/skorinko 60+ days, 200+ karma): r/macapps main-feed post, Lifetime flair, Trust: MAS. Earlier if Mailkin finishes top 3 in the December App Pile.
