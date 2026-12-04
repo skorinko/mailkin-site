@@ -25,7 +25,14 @@ Copy this block into each day below, or just do it alongside.
 ## Fri 4 Dec — accounts
 
 - [x] Product Hunt: update your existing Veteran profile (real name, photo, headline "Developer of Mailkin", about, links to mailkin.app and your socials). Follow the Mac and Productivity topics.
-- [ ] Create, all with the same handle and photo: Reddit, Hacker News, Mastodon (mastodon.social), Bluesky, X, Indie Hackers, AlternativeTo. Bio: canonical one-liner + "developer of Mailkin".
+- Create accounts, all with the same handle and photo. Bio: canonical one-liner + "developer of Mailkin".
+  - [x] Reddit
+  - [ ] Hacker News
+  - [ ] Mastodon (mastodon.social)
+  - [ ] Bluesky
+  - [ ] X
+  - [ ] Indie Hackers
+  - [ ] AlternativeTo
 - [ ] LinkedIn: add Mailkin as a project/position.
 - [ ] Read and save the current self-promotion rules: r/macapps (flair, karma/account-age minimums, posting days), r/MacOS, r/apple (self-promo thread only), Product Hunt launch guidelines, Show HN guidelines. Note any minimum karma you need by 14 Dec.
 - [ ] Daily routine.
