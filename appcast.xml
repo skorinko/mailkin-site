@@ -3,6 +3,27 @@
     <channel>
         <title>Mailkin</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Fri, 04 Dec 2026 10:29:24 +0100</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>Mail stays quick even when your Mac is very busy: if a translation takes too long, Mail shows the email right away and the translation appears as soon as it's ready.</li>
+  <li>If an update leaves Mailkin paused in Mail, the app now tells you and asks you to restart Mail.</li>
+  <li>Settings no longer says an installed language isn't downloaded.</li>
+  <li>Closing Mailkin's window now quits the app. Translation in Mail keeps working.</li>
+  <li>License and update settings now appear in your language.</li>
+  <li>Anonymous usage statistics (Settings › Privacy) now also include which features you use and how many emails were translated. Never your emails. You can turn them off there.</li>
+</ul>
+]]></description>
+            <enclosure url="https://downloads.mailkin.app/Mailkin-1.1.2-15.dmg" length="8782033" type="application/octet-stream" sparkle:edSignature="D7CR25VZ5mbTByhKYzl06FVn2kjkSggJTvXKlCx4EdtaFfwVA5KzIlq93AJhK2u94FKBih/dOmBlgQs8A21cAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://downloads.mailkin.app/Mailkin15-12.delta" sparkle:deltaFrom="12" length="600902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pvuhOfMRE9hvFjGgK9EJHkDI1efiF9utyFCAX/Ku0+q+haMnU/J+Yc97QaEk8yh+GNjAV5mmHLAnl+RMll4wAg=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin15-5.delta" sparkle:deltaFrom="5" length="822482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yzqb24ra4hOKmYBOJ7kIzLy+sZxzJUmPW1pIP2kZhyv/eLsizUlBjLZ/8OEBklm+cL5gbZwuA1utdw76EAAjDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.8</title>
             <pubDate>Thu, 19 Nov 2026 16:28:35 +0100</pubDate>
             <sparkle:version>12</sparkle:version>
