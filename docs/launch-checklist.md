@@ -32,7 +32,7 @@ Copy this block into each day below, or just do it alongside.
   - [x] Bluesky (@skorinko.bsky.social)
   - [x] X (@skorinko)
   - [x] Indie Hackers
-  - [ ] AlternativeTo
+  - [x] AlternativeTo (alternativeto.net/user/skorinko)
 - [x] LinkedIn: add Mailkin as a project/position.
 - [x] r/macapps rules read: until u/skorinko is 60 days old with 200+ karma (about 2 Feb 2027), Mailkin goes only in the monthly App Pile megathread. Details in launch-kit.md › Reddit.
 - [ ] Read and save the current self-promotion rules: r/MacOS, r/apple (self-promo thread only), Product Hunt launch guidelines, Show HN guidelines. Note any minimum karma you need by 14 Dec.
