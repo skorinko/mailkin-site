@@ -38,8 +38,8 @@ Copy this block into each day below, or just do it alongside.
 - [x] r/MacOS rules read: promotion only on Saturdays (UTC), Mac App Store apps only. Post planned for Sat 19 Dec.
 - [x] Product Hunt launch guide read: rules and limits are in launch-kit.md › Product Hunt.
 - [x] Show HN guidelines read: write the post and comment entirely by hand (no AI, not even editing); see launch-kit.md › Hacker News.
-- [x] r/apple rules read: Sundays only, after 5+ genuine r/apple comments in the past month. Post planned for Sun 10 Jan 2027. Note any minimum karma you need by 14 Dec.
-- [ ] Daily routine.
+- [x] r/apple rules read: Sundays only, after 5+ genuine r/apple comments in the past month. Post planned for Sun 10 Jan 2027.
+- [x] Daily routine.
 
 ## Sat 5 Dec — demo video
 
