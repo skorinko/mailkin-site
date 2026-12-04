@@ -200,7 +200,7 @@ Keep the App Store and the site saying the same things.
 - Translations were drafted by AI translators working from the app's `Localizable.xcstrings` and the App Store copy. **Each locale should get a native read-through** before you promote it heavily, starting with de, ja, fr and es.
 - Known choices to review:
   - The German site uses "Sie"; the app uses "du". Pick one. Matching the app is usually better.
-  - The app's **"Activate"** button (`Mailkin/App/Direct/DirectUnlockView.swift`) is missing from `Localizable.xcstrings`, so it may show in English in every language. The site uses "Aktivieren", "Activer", "Activar", "Attiva", "Ativar", アクティベート, 활성화, 激活 and 啟用.
+  - Fixed: the app's **"Activate"** button is now in `Localizable.xcstrings` in every locale. The site uses "Aktivieren", "Activer", "Activar", "Attiva", "Ativar", アクティベート, 활성화, 激活 and 啟用.
   - The German and French apps name the product "Mailkin Übersetzer" / "Mailkin Traducteur". The site keeps "Mailkin Translator Lifetime" for the purchase.
   - In fr, es, it and pt, language-page titles start with the language name ("Allemand : traduire…"), because the name is lowercase mid-sentence.
 - Add a new string to every locale file. `node scripts/i18n-check.mjs` and the CI check fail until all locales have it.

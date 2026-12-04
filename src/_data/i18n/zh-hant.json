@@ -205,6 +205,7 @@
       ["更新後 Mailkin 不再翻譯了，該怎麼辦？", "結束「郵件」並重新打開。如果在「郵件」開啟時更新了 Mailkin，「郵件」會在重新啟動前停止使用它，即使仍顯示 Mailkin 已開啟。發生這種情況時，Mailkin 會提醒你。如果 Mailkin 是在關閉時更新的，你會在下次打開 Mailkin 時看到提醒。"],
       ["Mailkin 多少錢？", "前 30 封翻譯的郵件免費。之後，一次性購買 14.99 歐元 / 14.99 美元即可解鎖無限翻譯，不需訂閱。請參閱<a href=\"{p}/buy/\">價格</a>。"],
       ["使用它需要什麼？", "一台執行 macOS 26 或以上版本的 Mac 和 Apple Mail。Mailkin 無法在 iPhone 或 iPad 上執行。"],
+      ["為什麼 Mailkin 需要 macOS 26？", "Mailkin 直接在「郵件」中翻譯，不需打開任何視窗。從 macOS 26 起，App 才能以這種方式使用 Apple 的裝置端翻譯。較早的 macOS 只能在畫面上顯示的視窗中翻譯，而「郵件」延伸功能沒有這樣的視窗。"],
       ["哪裡可以取得 Mailkin？", "從 mailkin.app 下載，或在 Mac App Store 取得。"],
       ["如何退款？", "在 mailkin.app 購買的，可在 14 天內獲得全額退款；請參閱<a href=\"/refunds/\">退款政策</a>。App Store 購買由 Apple 負責退款。"]
     ]

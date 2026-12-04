@@ -372,6 +372,7 @@
         "De quoi ai-je besoin pour l’utiliser ?",
         "D’un Mac sous macOS 26 ou version ultérieure et d’Apple Mail. Mailkin ne fonctionne pas sur iPhone ni sur iPad."
       ],
+      ["Pourquoi Mailkin nécessite-t-il macOS 26 ?", "Mailkin traduit directement dans Mail, sans ouvrir de fenêtre, et macOS 26 est la première version qui permet à une app d’utiliser ainsi la traduction sur l’appareil d’Apple. Les versions précédentes de macOS ne traduisent que depuis une fenêtre affichée à l’écran, ce qu’une extension Mail n’a pas."],
       [
         "Où obtenir Mailkin ?",
         "Téléchargez-le sur mailkin.app ou obtenez-le sur le Mac App Store."

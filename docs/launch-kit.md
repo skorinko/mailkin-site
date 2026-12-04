@@ -7,13 +7,56 @@ together.
 
 ## Before you launch anything
 
-- [ ] **People can pay.** Paddle live checkout is still off (`assets/buy.js`, `LIVE` is empty) and the App Store version is "coming soon". Launch posts send a burst of visitors once; make sure at least one way to buy works first, otherwise they'll use 30 free emails and leave.
+- [x] **People can pay.** Paddle live checkout at `/buy/` and the Mac App Store version are both live.
 - [ ] Search Console and Bing Webmaster Tools set up, sitemap submitted.
-- [ ] 60-second demo video uploaded (see below), so every listing can link it.
-- [ ] Screenshots ready: `assets/translated.png`, `assets/options.png`, plus one of the setup and one of Settings.
-- [ ] Decide on the launch week; space posts out (Product Hunt one day, Reddit and HN on other days) so you can answer every comment.
+- [ ] App Store provider ID added to `site.appStoreUrl` (`pt=`), so App Store clicks carry a campaign token.
+- [ ] 60-second demo video uploaded (see below), so every listing can link it. Also a 30-second cut and a 10-second clip of an email opening translated.
+- [x] Press kit with all screenshots, icon sizes and a ZIP: https://mailkin.app/press/ (`assets/press/`).
+- [ ] Product Hunt gallery images at 1270×760 and a 240×240 thumbnail.
+- [ ] Maker story written into the Product Hunt first comment (the bracketed part below).
+- [ ] App Store Featuring Nomination submitted for launch week (App Store Connect › Featuring).
+- [x] Launch week chosen: **14–18 December 2026** (runbook below).
 
-**Always:** say you're the developer, answer questions quickly and plainly, never ask friends to upvote (Product Hunt, HN and Reddit penalize it), and link to `https://mailkin.app/` with a `utm_source` so PostHog shows where people came from (e.g. `https://mailkin.app/?utm_source=producthunt`).
+**Always:** say you're the developer, answer questions quickly and plainly, never ask friends to upvote (Product Hunt, HN and Reddit penalize it), and use a tracked link from the table below so PostHog shows where people came from.
+
+## Launch runbook (14–18 December 2026)
+
+One big channel a day, so every comment gets an answer within minutes.
+
+| Day | Channel | What to do |
+|---|---|---|
+| Before 8 Dec | Accounts | Product Hunt, Reddit, Hacker News, Mastodon, Bluesky, X, Indie Hackers, AlternativeTo. Comment usefully for a week before posting your own app. |
+| 8–11 Dec | Listings and press | Directories (AlternativeTo, MacUpdate, Softpedia, awesome-mac PR, Indie Hackers, SaaSHub, Uneed, Peerlist). Press pitches go out on 9–10 Dec; see `press-contacts.md`. |
+| Mon 14 Dec | Social + r/macapps | Social posts with the 10-second clip, pinned. Then the r/macapps post. |
+| Tue 15 Dec | Product Hunt | Goes live 00:01 PT (09:01 CET). Stay online all day; answer everything. |
+| Wed 16 Dec | Show HN | Post 14:00–16:00 CET. Link the technical post in the first comment. |
+| Thu 17 Dec | Regional and threads | German forums and subs, V2EX; answer existing "translate email in Mail" threads. |
+| Fri 18 Dec | Wrap-up | Thank-you post with one real number; one follow-up to press that didn't reply; update App Store promotional text. |
+| From 5 Jan | Second wave | Press and YouTube follow-ups, the localized pitches, an Indie Hackers retrospective with real numbers. |
+
+### Tracked links
+
+Campaign for all launch links: `utm_campaign=launch-dec26`.
+
+| Where | Link |
+|---|---|
+| Product Hunt | `https://mailkin.app/?utm_source=producthunt&utm_campaign=launch-dec26` |
+| Hacker News | `https://mailkin.app/?utm_source=hackernews&utm_campaign=launch-dec26` |
+| r/macapps | `https://mailkin.app/?utm_source=reddit-macapps&utm_campaign=launch-dec26` |
+| Other subreddits | `https://mailkin.app/?utm_source=reddit-<sub>&utm_campaign=launch-dec26` |
+| Mastodon | `https://mailkin.app/?utm_source=mastodon&utm_campaign=launch-dec26` |
+| Bluesky | `https://mailkin.app/?utm_source=bluesky&utm_campaign=launch-dec26` |
+| X | `https://mailkin.app/?utm_source=x&utm_campaign=launch-dec26` |
+| LinkedIn | `https://mailkin.app/?utm_source=linkedin&utm_campaign=launch-dec26` |
+| YouTube | `https://mailkin.app/?utm_source=youtube&utm_campaign=launch-dec26` |
+| Press (per outlet) | `https://mailkin.app/?utm_source=press-<outlet>&utm_campaign=launch-dec26` |
+| Directories | `https://mailkin.app/?utm_source=<directory>&utm_campaign=launch-dec26` |
+
+Submit Show HN with the clean URL `https://mailkin.app/` (HN readers distrust tracking parameters); PostHog still attributes it through the `news.ycombinator.com` referrer.
+
+### Saved replies
+
+Kept in [saved-replies.md](saved-replies.md): the macOS 26 requirement, turning the extension on, App Store vs direct, refunds, attachments opening slowly, and press key requests.
 
 ## Core facts (copy from here)
 

@@ -1,5 +1,5 @@
 {
-  "oneLiner": "Mailkin ist eine Mac-App, die E-Mails direkt in Apple Mail automatisch übersetzt, auf Ihrem Mac, in 25 Sprachen.",
+  "oneLiner": "Mailkin ist eine Mac-App, die E-Mails direkt in Apple Mail automatisch übersetzt, auf deinem Mac, in 25 Sprachen.",
   "skip": "Zum Inhalt springen",
   "nav": {
     "translate": "So funktioniert’s",
@@ -28,19 +28,19 @@
     "pricing": "Einmalig 14,99 € · Preise",
     "note": "Kostenloser Download: 30 übersetzte E-Mails gratis, danach ein einmaliger Kauf. Erfordert macOS 26 oder neuer. Auch im Mac App Store.",
     "appStoreAlt": "Laden im Mac App Store",
-    "bandTitle": "Lesen Sie Ihre nächste fremdsprachige E-Mail in Ihrer Sprache",
-    "bandText": "Laden Sie Mailkin herunter, aktivieren Sie es in Mail und öffnen Sie eine E-Mail. Ihre ersten 30 übersetzten E-Mails sind kostenlos."
+    "bandTitle": "Lies deine nächste fremdsprachige E-Mail in deiner Sprache",
+    "bandText": "Lade Mailkin herunter, aktiviere es in Mail und öffne eine E-Mail. Deine ersten 30 übersetzten E-Mails sind kostenlos."
   },
   "facts": {
     "title": "Mailkin auf einen Blick",
     "rows": [
       [
         "Was es ist",
-        "Eine Mac-App, die Apple Mail um automatische Übersetzung erweitert. E-Mails in anderen Sprachen erscheinen beim Öffnen in Ihrer Sprache."
+        "Eine Mac-App, die Apple Mail um automatische Übersetzung erweitert. E-Mails in anderen Sprachen erscheinen beim Öffnen in deiner Sprache."
       ],
       [
         "Wie übersetzt wird",
-        "Mit der integrierten Übersetzung von Apple, auf Ihrem Mac. Ihre E-Mails werden nirgendwohin gesendet."
+        "Mit der integrierten Übersetzung von Apple, auf deinem Mac. Deine E-Mails werden nirgendwohin gesendet."
       ],
       [
         "Sprachen",
@@ -60,24 +60,24 @@
   "lastUpdated": "Zuletzt aktualisiert",
   "home": {
     "title": "Mailkin: E-Mail-Übersetzer für Apple Mail auf dem Mac",
-    "description": "Mailkin übersetzt fremdsprachige E-Mails direkt in Mail auf Ihrem Mac. Privat, auf Ihrem Gerät. Die ersten 30 übersetzten E-Mails sind kostenlos.",
-    "h1": "Jede E-Mail in Ihrer Sprache lesen",
-    "lead": "Mailkin übersetzt E-Mails in anderen Sprachen direkt in Mail auf Ihrem Mac. Öffnen Sie eine E-Mail auf Englisch, Japanisch oder Spanisch und lesen Sie sie an Ort und Stelle in Ihrer Sprache.",
+    "description": "Mailkin übersetzt fremdsprachige E-Mails direkt in Mail auf deinem Mac. Privat, auf deinem Gerät. Die ersten 30 übersetzten E-Mails sind kostenlos.",
+    "h1": "Jede E-Mail in deiner Sprache lesen",
+    "lead": "Mailkin übersetzt E-Mails in anderen Sprachen direkt in Mail auf deinem Mac. Öffne eine E-Mail auf Englisch, Japanisch oder Spanisch und lies sie an Ort und Stelle in deiner Sprache.",
     "iconAlt": "App-Symbol von Mailkin",
     "shotTranslatedAlt": "Eine deutsche E-Mail, in Mail ins Englische übersetzt, mit einem Banner, das die Originalsprache Deutsch nennt",
     "shotOptionsAlt": "Die Optionen von Mailkin in Mail: Original zeigen sowie Einstellungen für diese E-Mail und diesen Absender",
     "cards": [
       [
         "Automatisch",
-        "E-Mails in den Sprachen, die Sie auswählen, werden beim Öffnen übersetzt. E-Mails, die schon in Ihrer Sprache sind, bleiben unverändert."
+        "E-Mails in den Sprachen, die du auswählst, werden beim Öffnen übersetzt. E-Mails, die schon in deiner Sprache sind, bleiben unverändert."
       ],
       [
         "Ein Klick zurück",
-        "„Original zeigen“ holt den Originaltext zurück. Legen Sie fest, ob eine E-Mail oder ein Absender immer oder nie übersetzt wird."
+        "„Original zeigen“ holt den Originaltext zurück. Lege fest, ob eine E-Mail oder ein Absender immer oder nie übersetzt wird."
       ],
       [
         "Privat",
-        "Die Übersetzung läuft auf Ihrem Mac mit der integrierten Übersetzung von Apple. Ihre E-Mails werden nirgendwohin gesendet."
+        "Die Übersetzung läuft auf deinem Mac mit der integrierten Übersetzung von Apple. Deine E-Mails werden nirgendwohin gesendet."
       ],
       [
         "25 Sprachen",
@@ -85,23 +85,23 @@
       ],
       [
         "Einmal bezahlen",
-        "Kein Abo. Ein einziger Kauf schaltet unbegrenzte Übersetzungen auf Ihren Macs frei. <a href=\"{p}/buy/\">Zu den Preisen</a>."
+        "Kein Abo. Ein einziger Kauf schaltet unbegrenzte Übersetzungen auf deinen Macs frei. <a href=\"{p}/buy/\">Zu den Preisen</a>."
       ],
       [
-        "Ihr Postfach bleibt, wie es ist",
-        "Mailkin ändert nur, was Mail Ihnen anzeigt. Die E-Mails selbst werden nie verändert."
+        "Dein Postfach bleibt, wie es ist",
+        "Mailkin ändert nur, was Mail dir anzeigt. Die E-Mails selbst werden nie verändert."
       ]
     ],
     "originalTitle": "Das Original ist nur einen Klick entfernt",
     "howTitle": "So funktioniert’s",
     "howSteps": [
-      "Laden Sie Mailkin herunter und wählen Sie die Sprache, in der Sie Ihre E-Mails lesen möchten.",
-      "Wählen Sie die Sprachen, in denen Sie E-Mails erhalten. macOS lädt jede davon einmalig von Apple.",
-      "Aktivieren Sie Mailkin unter Mail › Einstellungen › Erweiterungen. Ab dann öffnen sich E-Mails in diesen Sprachen übersetzt."
+      "Lade Mailkin herunter und wähle die Sprache, in der du deine E-Mails lesen möchtest.",
+      "Wähle die Sprachen, in denen du E-Mails erhältst. macOS lädt jede davon einmalig von Apple.",
+      "Aktiviere Mailkin unter Mail › Einstellungen › Erweiterungen. Ab dann öffnen sich E-Mails in diesen Sprachen übersetzt."
     ],
     "howMore": "Mehr zum Thema <a href=\"{p}/translate-email-apple-mail/\">E-Mails in Apple Mail übersetzen</a>.",
     "languagesTitle": "E-Mails aus 25 Sprachen übersetzen",
-    "languagesText": "Mailkin erkennt die Sprache jeder E-Mail, die Sie öffnen. Hier einige der häufigsten:",
+    "languagesText": "Mailkin erkennt die Sprache jeder E-Mail, die du öffnest. Hier einige der häufigsten:",
     "languagesAll": "Alle 25 Sprachen",
     "faqTitle": "Fragen",
     "faqMore": "Weitere Fragen und Antworten"
@@ -110,24 +110,24 @@
     "title": "E-Mails in Apple Mail auf dem Mac übersetzen | Mailkin",
     "description": "Apple Mail kann ganze E-Mails nicht selbst übersetzen. Mailkin ergänzt Mail auf dem Mac um automatische Übersetzung auf dem Gerät, in 25 Sprachen.",
     "h1": "E-Mails in Apple Mail auf dem Mac übersetzen",
-    "answer": "Apple Mail auf dem Mac kann eine E-Mail nicht von sich aus übersetzen: Sie können nur Text markieren und „Übersetzen“ wählen, Stück für Stück. Mailkin ergänzt Mail um automatische Übersetzung. E-Mails in anderen Sprachen erscheinen in Ihrer Sprache, sobald Sie sie öffnen, übersetzt auf Ihrem Mac.",
+    "answer": "Apple Mail auf dem Mac kann eine E-Mail nicht von sich aus übersetzen: Du kannst nur Text markieren und „Übersetzen“ wählen, Stück für Stück. Mailkin ergänzt Mail um automatische Übersetzung. E-Mails in anderen Sprachen erscheinen in deiner Sprache, sobald du sie öffnest, übersetzt auf deinem Mac.",
     "builtinTitle": "Kann Apple Mail E-Mails übersetzen?",
-    "builtinText": "Nicht automatisch. macOS hat einen Befehl „Übersetzen“: Markieren Sie Text in einer E-Mail, klicken Sie bei gedrückter Ctrl-Taste darauf und wählen Sie „Übersetzen“. Ein kleines Fenster zeigt die Übersetzung der Auswahl. Das wiederholen Sie bei jeder E-Mail, die E-Mail selbst bleibt in der Originalsprache und die Formatierung geht verloren.",
-    "stepsTitle": "So übersetzen Sie jede E-Mail automatisch",
+    "builtinText": "Nicht automatisch. macOS hat einen Befehl „Übersetzen“: Markiere Text in einer E-Mail, klicke bei gedrückter Ctrl-Taste darauf und wähle „Übersetzen“. Ein kleines Fenster zeigt die Übersetzung der Auswahl. Das wiederholst du bei jeder E-Mail, die E-Mail selbst bleibt in der Originalsprache und die Formatierung geht verloren.",
+    "stepsTitle": "So übersetzt du jede E-Mail automatisch",
     "steps": [
-      "<a href=\"/download\" data-track=\"download\" data-placement=\"hub_steps\">Laden Sie Mailkin herunter</a> und öffnen Sie es.",
-      "Wählen Sie die Sprache, in der Sie E-Mails lesen möchten, zum Beispiel Deutsch.",
-      "Wählen Sie die Sprachen, in denen Sie E-Mails erhalten. macOS lädt jede davon einmalig von Apple.",
-      "Öffnen Sie in Mail <strong>Mail › Einstellungen › Erweiterungen</strong> und aktivieren Sie Mailkin.",
-      "Öffnen Sie eine E-Mail in einer Ihrer Sprachen. Sie erscheint übersetzt, mit einem Banner, das die Originalsprache nennt."
+      "<a href=\"/download\" data-track=\"download\" data-placement=\"hub_steps\">Lade Mailkin herunter</a> und öffne es.",
+      "Wähle die Sprache, in der du E-Mails lesen möchtest, zum Beispiel Deutsch.",
+      "Wähle die Sprachen, in denen du E-Mails erhältst. macOS lädt jede davon einmalig von Apple.",
+      "Öffne in Mail <strong>Mail › Einstellungen › Erweiterungen</strong> und aktiviere Mailkin.",
+      "Öffne eine E-Mail in einer deiner Sprachen. Sie erscheint übersetzt, mit einem Banner, das die Originalsprache nennt."
     ],
     "stepsNote": "Die Einrichtung dauert etwa zwei Minuten. Die Taste „Einrichtung prüfen“ in Mailkin bestätigt jeden Schritt und kann eine Test-E-Mail öffnen.",
     "lookTitle": "So sieht eine übersetzte E-Mail aus",
-    "lookText": "Die Übersetzung ersetzt den Text in der Nachrichtenansicht und behält Layout, Links und Bilder der E-Mail bei. Ein Banner oben nennt die Originalsprache der E-Mail. Klicken Sie im Banner auf <strong>Optionen</strong>, um das Original zu zeigen, die erkannte Sprache zu korrigieren oder festzulegen, ob diese E-Mail oder dieser Absender immer oder nie übersetzt wird.",
-    "privateTitle": "Privat: Ihre E-Mails verlassen Ihren Mac nicht",
-    "privateText": "Mailkin nutzt die Übersetzung von Apple auf dem Gerät, dieselbe Technik wie die App „Übersetzen“. Kein E-Mail-Text wird an Mailkin, Apple oder sonst jemanden gesendet, und es gibt kein Konto. Mailkin ändert nur, was Mail anzeigt: Die E-Mails in Ihrem Postfach bleiben genau so, wie sie angekommen sind. Signierte E-Mails bleiben unangetastet.",
+    "lookText": "Die Übersetzung ersetzt den Text in der Nachrichtenansicht und behält Layout, Links und Bilder der E-Mail bei. Ein Banner oben nennt die Originalsprache der E-Mail. Klicke im Banner auf <strong>Optionen</strong>, um das Original zu zeigen, die erkannte Sprache zu korrigieren oder festzulegen, ob diese E-Mail oder dieser Absender immer oder nie übersetzt wird.",
+    "privateTitle": "Privat: Deine E-Mails verlassen deinen Mac nicht",
+    "privateText": "Mailkin nutzt die Übersetzung von Apple auf dem Gerät, dieselbe Technik wie die App „Übersetzen“. Kein E-Mail-Text wird an Mailkin, Apple oder sonst jemanden gesendet, und es gibt kein Konto. Mailkin ändert nur, was Mail anzeigt: Die E-Mails in deinem Postfach bleiben genau so, wie sie angekommen sind. Signierte E-Mails bleiben unangetastet.",
     "accountsTitle": "Funktioniert mit jedem Account in Mail",
-    "accountsText": "Mailkin arbeitet direkt in Mail und übersetzt daher E-Mails aus jedem Account, den Sie dort hinzugefügt haben: iCloud, Gmail, Outlook und Exchange, Yahoo oder jeder andere IMAP-Account.",
+    "accountsText": "Mailkin arbeitet direkt in Mail und übersetzt daher E-Mails aus jedem Account, den du dort hinzugefügt hast: iCloud, Gmail, Outlook und Exchange, Yahoo oder jeder andere IMAP-Account.",
     "compareTitle": "Integrierte Übersetzung oder Mailkin?",
     "compareHead": [
       "",
@@ -151,7 +151,7 @@
         "Ja"
       ],
       [
-        "Läuft auf Ihrem Mac",
+        "Läuft auf deinem Mac",
         "Ja, mit geladenen Sprachen",
         "Ja, immer"
       ],
@@ -164,7 +164,7 @@
     "faq": [
       [
         "Übersetzt Mailkin E-Mails, die ich schreibe?",
-        "Noch nicht. Mailkin übersetzt die E-Mails, die Sie erhalten. Sie können in Ihrer eigenen Sprache antworten oder den Befehl „Übersetzen“ auf Ihren eigenen Text anwenden."
+        "Noch nicht. Mailkin übersetzt die E-Mails, die du erhältst. Du kannst in deiner eigenen Sprache antworten oder den Befehl „Übersetzen“ auf deinen eigenen Text anwenden."
       ],
       [
         "Funktioniert es offline?",
@@ -172,7 +172,7 @@
       ],
       [
         "Werden meine E-Mails an einen Server gesendet?",
-        "Nein. Die Übersetzung läuft auf Ihrem Mac mit der integrierten Übersetzung von Apple. Mailkin hat keinen Server, der Ihre E-Mails sieht."
+        "Nein. Die Übersetzung läuft auf deinem Mac mit der integrierten Übersetzung von Apple. Mailkin hat keinen Server, der deine E-Mails sieht."
       ],
       [
         "Verändert Mailkin meine E-Mails?",
@@ -182,71 +182,71 @@
   },
   "languages": {
     "title": "Sprachen, die Mailkin in Apple Mail übersetzt | Mailkin",
-    "description": "Mailkin übersetzt E-Mails in Apple Mail zwischen 25 Sprachen, auf Ihrem Mac. Die vollständige Liste und wie Sprachen geladen und erkannt werden.",
+    "description": "Mailkin übersetzt E-Mails in Apple Mail zwischen 25 Sprachen, auf deinem Mac. Die vollständige Liste und wie Sprachen geladen und erkannt werden.",
     "h1": "25 Sprachen, übersetzt in Mail",
-    "intro": "Mailkin nutzt die integrierte Übersetzung von Apple und unterstützt daher die Sprachen, die macOS auf Ihrem Mac übersetzt. Jede E-Mail in einer dieser Sprachen kann in jeder anderen angezeigt werden:",
+    "intro": "Mailkin nutzt die integrierte Übersetzung von Apple und unterstützt daher die Sprachen, die macOS auf deinem Mac übersetzt. Jede E-Mail in einer dieser Sprachen kann in jeder anderen angezeigt werden:",
     "downloadTitle": "Sprachen werden einmalig geladen",
-    "downloadText": "Wenn Sie in Mailkin eine Sprache auswählen, lädt macOS sie einmalig von Apple. Danach werden E-Mails in dieser Sprache auf Ihrem Mac übersetzt, auch offline.",
+    "downloadText": "Wenn du in Mailkin eine Sprache auswählst, lädt macOS sie einmalig von Apple. Danach werden E-Mails in dieser Sprache auf deinem Mac übersetzt, auch offline.",
     "detectTitle": "Die Sprache jeder E-Mail wird erkannt",
-    "detectText": "Mailkin erkennt die Sprache jeder E-Mail, die Sie öffnen. Liegt es einmal falsch, wählen Sie die richtige Sprache unter „Optionen“ im Banner der E-Mail.",
-    "choiceTitle": "Sie bestimmen, was übersetzt wird",
-    "choiceText": "Legen Sie für jede Sprache fest, ob Mailkin automatisch übersetzt, nur auf Wunsch oder nie. E-Mails, die schon in Ihrer Sprache sind, bleiben immer unverändert.",
+    "detectText": "Mailkin erkennt die Sprache jeder E-Mail, die du öffnest. Liegt es einmal falsch, wähle die richtige Sprache unter „Optionen“ im Banner der E-Mail.",
+    "choiceTitle": "Du bestimmst, was übersetzt wird",
+    "choiceText": "Lege für jede Sprache fest, ob Mailkin automatisch übersetzt, nur auf Wunsch oder nie. E-Mails, die schon in deiner Sprache sind, bleiben immer unverändert.",
     "pagesTitle": "Ratgeber nach Sprache"
   },
   "langPage": {
     "title": "E-Mails auf {Lang} in Apple Mail übersetzen | Mailkin",
-    "description": "E-Mails auf {lang} direkt in Apple Mail auf {target} lesen. Mailkin übersetzt sie automatisch und privat auf Ihrem Mac. 30 E-Mails kostenlos.",
+    "description": "E-Mails auf {lang} direkt in Apple Mail auf {target} lesen. Mailkin übersetzt sie automatisch und privat auf deinem Mac. 30 E-Mails kostenlos.",
     "h1": "E-Mails auf {lang} in Apple Mail übersetzen",
-    "intro": "Mailkin zeigt E-Mails auf {lang} auf {target} an, sobald Sie sie in Mail auf Ihrem Mac öffnen. Die Übersetzung erscheint anstelle des Originaltexts, behält das Layout der E-Mail bei und entsteht vollständig auf Ihrem Mac.",
+    "intro": "Mailkin zeigt E-Mails auf {lang} auf {target} an, sobald du sie in Mail auf deinem Mac öffnest. Die Übersetzung erscheint anstelle des Originaltexts, behält das Layout der E-Mail bei und entsteht vollständig auf deinem Mac.",
     "exampleTitle": "Beispiel: eine E-Mail auf {lang}",
     "originalLabel": "Original auf {lang}",
-    "translatedLabel": "Was Sie mit Mailkin in Mail sehen",
+    "translatedLabel": "Was du mit Mailkin in Mail siehst",
     "exampleNote": "Maschinelle Übersetzung durch die Übersetzungstechnik von Apple auf dem Gerät. „Original zeigen“ holt den Originaltext zurück.",
     "noteTitle": "Über E-Mails auf {lang}",
-    "setupTitle": "So richten Sie es ein",
+    "setupTitle": "So richtest du es ein",
     "steps": [
-      "<a href=\"/download\" data-track=\"download\" data-placement=\"language_page\">Laden Sie Mailkin herunter</a> und wählen Sie {target} als Sprache, in der Sie E-Mails lesen.",
-      "Aktivieren Sie {lang} im Tab „Sprachen“ von Mailkin. macOS lädt die Sprache einmalig von Apple.",
-      "Aktivieren Sie Mailkin unter <strong>Mail › Einstellungen › Erweiterungen</strong>.",
-      "Öffnen Sie eine E-Mail auf {lang}. Sie erscheint auf {target}, mit einem Banner, der auf die Übersetzung hinweist."
+      "<a href=\"/download\" data-track=\"download\" data-placement=\"language_page\">Lade Mailkin herunter</a> und wähle {target} als Sprache, in der du E-Mails liest.",
+      "Aktiviere {lang} im Tab „Sprachen“ von Mailkin. macOS lädt die Sprache einmalig von Apple.",
+      "Aktiviere Mailkin unter <strong>Mail › Einstellungen › Erweiterungen</strong>.",
+      "Öffne eine E-Mail auf {lang}. Sie erscheint auf {target}, mit einem Banner, das auf die Übersetzung hinweist."
     ],
     "faqTitle": "Fragen",
     "faq": [
       [
         "Wird die E-Mail auf {lang} zum Übersetzen ins Internet gesendet?",
-        "Nein. Mailkin nutzt die Übersetzung von Apple auf dem Gerät. macOS lädt {lang} einmalig von Apple, danach werden E-Mails auf {lang} auf Ihrem Mac übersetzt, ohne irgendwohin gesendet zu werden."
+        "Nein. Mailkin nutzt die Übersetzung von Apple auf dem Gerät. macOS lädt {lang} einmalig von Apple, danach werden E-Mails auf {lang} auf deinem Mac übersetzt, ohne irgendwohin gesendet zu werden."
       ],
       [
         "Was, wenn Mailkin die falsche Sprache erkennt?",
-        "Klicken Sie im Banner der E-Mail auf „Optionen“ und wählen Sie unter „Sprache“ die richtige. Mailkin übersetzt die E-Mail dann neu."
+        "Klicke im Banner der E-Mail auf „Optionen“ und wähle unter „Sprache“ die richtige. Mailkin übersetzt die E-Mail dann neu."
       ],
       [
         "Kann ich manche E-Mails auf {lang} belassen?",
-        "Ja. Stellen Sie einen Absender oder eine einzelne E-Mail auf „Nicht übersetzen“ oder legen Sie fest, dass {lang} nur auf Wunsch übersetzt wird."
+        "Ja. Stelle einen Absender oder eine einzelne E-Mail auf „Nicht übersetzen“ oder lege fest, dass {lang} nur auf Wunsch übersetzt wird."
       ]
     ],
     "otherTitle": "Weitere Sprachen"
   },
   "buy": {
     "title": "Mailkin: Preise",
-    "description": "Mailkin kostet einmalig 14,99 € / 14,99 US$. Kein Abo. Ihre ersten 30 übersetzten E-Mails sind kostenlos.",
+    "description": "Mailkin kostet einmalig 14,99 € / 14,99 US$. Kein Abo. Deine ersten 30 übersetzten E-Mails sind kostenlos.",
     "h1": "Einmal bezahlen. Jede E-Mail übersetzen.",
-    "lead": "Mailkin Translator Lifetime schaltet unbegrenzte Übersetzungen in Mail auf Ihrem Mac frei. Kein Abo, kein Konto.",
+    "lead": "Mailkin Translator Lifetime schaltet unbegrenzte Übersetzungen in Mail auf deinem Mac frei. Kein Abo, kein Konto.",
     "per": "Einmaliger Kauf. Der Preis enthält die Mehrwert- bzw. Umsatzsteuer, wo sie anfällt.",
     "waiting": "Der Online-Kauf ist bald verfügbar",
-    "tryFirst": "Erst ausprobieren: <a href=\"/download\" data-track=\"download\" data-placement=\"buy_try_first\">Laden Sie Mailkin herunter</a>, Ihre ersten 30 übersetzten E-Mails sind kostenlos.",
+    "tryFirst": "Erst ausprobieren: <a href=\"/download\" data-track=\"download\" data-placement=\"buy_try_first\">Lade Mailkin herunter</a>, deine ersten 30 übersetzten E-Mails sind kostenlos.",
     "cards": [
       [
-        "Was Sie erhalten",
-        "Einen Lizenzschlüssel für Mailkin Translator Lifetime, direkt nach dem Kauf per E-Mail zugeschickt. Fügen Sie ihn in Mailkin ein, um unbegrenzte Übersetzungen freizuschalten."
+        "Was du erhältst",
+        "Einen Lizenzschlüssel für Mailkin Translator Lifetime, direkt nach dem Kauf per E-Mail zugeschickt. Füge ihn in Mailkin ein, um unbegrenzte Übersetzungen freizuschalten."
       ],
       [
         "Unbegrenzte Übersetzungen",
-        "Jede E-Mail in den Sprachen, die Sie auswählen, wird in Mail übersetzt, ohne monatliches Limit."
+        "Jede E-Mail in den Sprachen, die du auswählst, wird in Mail übersetzt, ohne monatliches Limit."
       ],
       [
-        "Alle Ihre Macs",
-        "Nutzen Sie Ihre Lizenz auf jedem Mac, den Sie persönlich verwenden."
+        "Alle deine Macs",
+        "Nutze deine Lizenz auf jedem Mac, den du persönlich verwendest."
       ],
       [
         "Updates inklusive",
@@ -254,22 +254,22 @@
       ],
       [
         "Privat",
-        "Die Übersetzung läuft auf Ihrem Mac. Ihre E-Mails werden nirgendwohin gesendet."
+        "Die Übersetzung läuft auf deinem Mac. Deine E-Mails werden nirgendwohin gesendet."
       ],
       [
         "14 Tage Rückerstattung",
-        "Nicht zufrieden? Innerhalb von 14 Tagen nach dem Kauf erhalten Sie den vollen Betrag zurück. Siehe <a href=\"/refunds/\">Rückerstattungsrichtlinie</a>."
+        "Nicht zufrieden? Innerhalb von 14 Tagen nach dem Kauf erhältst du den vollen Betrag zurück. Siehe <a href=\"/refunds/\">Rückerstattungsrichtlinie</a>."
       ]
     ],
     "waysTitle": "Zwei Wege zum Kauf",
-    "wayWeb": "<strong>Über diese Website</strong>: Laden Sie Mailkin von mailkin.app herunter und schalten Sie es mit einem Lizenzschlüssel frei. Unser Bestellprozess wird von unserem Online-Händler Paddle.com abgewickelt, der als Merchant of Record für diese Bestellungen auftritt.",
-    "wayStore": "<strong>Über den Mac App Store</strong>: Kaufen Sie Mailkin Translator Lifetime in der App-Store-Version. Die Zahlung wickelt Apple ab, und der Kauf lässt sich über die Familienfreigabe teilen.",
+    "wayWeb": "<strong>Über diese Website</strong>: Lade Mailkin von mailkin.app herunter und schalte es mit einem Lizenzschlüssel frei. Unser Bestellprozess wird von unserem Online-Händler Paddle.com abgewickelt, der als Merchant of Record für diese Bestellungen auftritt.",
+    "wayStore": "<strong>Über den Mac App Store</strong>: Kaufe Mailkin Translator Lifetime in der App-Store-Version. Die Zahlung wickelt Apple ab, und der Kauf lässt sich über die Familienfreigabe teilen.",
     "smallKeys": "Ein Lizenzschlüssel schaltet die Version von mailkin.app frei, ein App-Store-Kauf die App-Store-Version. Käufe lassen sich nicht zwischen beiden übertragen.",
-    "smallTerms": "Erfordert macOS 26 oder neuer. Mit dem Kauf stimmen Sie den <a href=\"/terms/\">AGB</a> und der <a href=\"/refunds/\">Rückerstattungsrichtlinie</a> zu. Fragen: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
+    "smallTerms": "Erfordert macOS 26 oder neuer. Mit dem Kauf stimmst du den <a href=\"/terms/\">AGB</a> und der <a href=\"/refunds/\">Rückerstattungsrichtlinie</a> zu. Fragen: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {
       "buy": "Mailkin kaufen",
-      "sandbox": "Sandbox-Modus: nur Testkäufe. Verwenden Sie die Karte 4242 4242 4242 4242.",
-      "thanks": "Vielen Dank! Ihr Lizenzschlüssel ist unterwegs{to}. Er kommt meist innerhalb einer Minute an. Sehen Sie im Spam-Ordner nach, falls Sie ihn nicht finden.",
+      "sandbox": "Sandbox-Modus: nur Testkäufe. Verwende die Karte 4242 4242 4242 4242.",
+      "thanks": "Vielen Dank! Dein Lizenzschlüssel ist unterwegs{to}. Er kommt meist innerhalb einer Minute an. Sieh im Spam-Ordner nach, falls du ihn nicht findest.",
       "thanksTo": " an {email}",
       "done": "Kauf abgeschlossen"
     }
@@ -278,19 +278,19 @@
     "title": "Mailkin Support",
     "description": "Hilfe zu Mailkin, dem E-Mail-Übersetzer für Mail auf dem Mac: Einrichtung, Fragen zur Übersetzung, Käufe und Kontakt.",
     "h1": "Support",
-    "intro": "Fragen, Probleme oder Ideen? Schreiben Sie an <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>. Nachrichten gehen direkt an den Entwickler.",
+    "intro": "Fragen, Probleme oder Ideen? Schreibe an <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>. Nachrichten gehen direkt an den Entwickler.",
     "sections": [
       [
         "Einrichtung",
-        "<p><a href=\"/download\" data-track=\"download\" data-placement=\"support_setup\">Laden Sie Mailkin herunter</a>, öffnen Sie das Disk-Image und ziehen Sie Mailkin in den Ordner „Programme“. Öffnen Sie dann Mailkin und folgen Sie der Einrichtung. Sie dauert etwa zwei Minuten:</p><ol><li>Wählen Sie die Sprache, in die Ihre E-Mails übersetzt werden sollen.</li><li>Wählen Sie die Sprachen, in denen Sie E-Mails erhalten. macOS lädt jede davon einmalig von Apple.</li><li>Öffnen Sie in Mail <strong>Mail › Einstellungen › Erweiterungen</strong> und aktivieren Sie Mailkin.</li></ol>"
+        "<p><a href=\"/download\" data-track=\"download\" data-placement=\"support_setup\">Lade Mailkin herunter</a>, öffne das Disk-Image und ziehe Mailkin in den Ordner „Programme“. Öffne dann Mailkin und folge der Einrichtung. Sie dauert etwa zwei Minuten:</p><ol><li>Wähle die Sprache, in die deine E-Mails übersetzt werden sollen.</li><li>Wähle die Sprachen, in denen du E-Mails erhältst. macOS lädt jede davon einmalig von Apple.</li><li>Öffne in Mail <strong>Mail › Einstellungen › Erweiterungen</strong> und aktiviere Mailkin.</li></ol>"
       ],
       [
         "Eine E-Mail wurde nicht übersetzt",
-        "<ul><li><strong>Prüfen Sie, ob ihre Sprache aktiviert ist.</strong> Mailkin übersetzt nur die Sprachen, die im Tab „Sprachen“ eingeschaltet sind, und erst, wenn sie geladen sind.</li><li><strong>Sehr lange E-Mails</strong> mit über 20.000 Zeichen, etwa große Newsletter, werden nicht automatisch übersetzt. Klicken Sie im Banner der E-Mail auf <strong>Optionen</strong> und dann auf <strong>Diese E-Mail übersetzen</strong>.</li><li><strong>Falsche Sprache erkannt?</strong> Wählen Sie die richtige unter <strong>Sprache</strong> in denselben Optionen.</li><li><strong>Führen Sie „Einrichtung prüfen“ aus.</strong> Öffnen Sie Mailkin und klicken Sie oben rechts auf die Taste mit dem Stethoskop. Sie prüft jeden Schritt und kann eine Test-E-Mail in Mail öffnen, um zu bestätigen, dass die Übersetzung funktioniert.</li></ul>"
+        "<ul><li><strong>Prüfe, ob ihre Sprache aktiviert ist.</strong> Mailkin übersetzt nur die Sprachen, die im Tab „Sprachen“ eingeschaltet sind, und erst, wenn sie geladen sind.</li><li><strong>Sehr lange E-Mails</strong> mit über 20.000 Zeichen, etwa große Newsletter, werden nicht automatisch übersetzt. Klicke im Banner der E-Mail auf <strong>Optionen</strong> und dann auf <strong>Diese E-Mail übersetzen</strong>.</li><li><strong>Falsche Sprache erkannt?</strong> Wähle die richtige unter <strong>Sprache</strong> in denselben Optionen.</li><li><strong>Führe „Einrichtung prüfen“ aus.</strong> Öffne Mailkin und klicke oben rechts auf die Taste mit dem Stethoskop. Sie prüft jeden Schritt und kann eine Test-E-Mail in Mail öffnen, um zu bestätigen, dass die Übersetzung funktioniert.</li></ul>"
       ],
       [
         "Das Original anzeigen",
-        "<p>Klicken Sie im Banner über einer übersetzten E-Mail auf <strong>Optionen</strong> und dann auf <strong>Original zeigen</strong>. Sie können eine E-Mail oder einen Absender auch auf <strong>Immer übersetzen</strong> oder <strong>Nicht übersetzen</strong> stellen.</p>"
+        "<p>Klicke im Banner über einer übersetzten E-Mail auf <strong>Optionen</strong> und dann auf <strong>Original zeigen</strong>. Du kannst eine E-Mail oder einen Absender auch auf <strong>Immer übersetzen</strong> oder <strong>Nicht übersetzen</strong> stellen.</p>"
       ],
       [
         "Sprachen",
@@ -298,22 +298,22 @@
       ],
       [
         "Kostenlose Übersetzungen und Kauf",
-        "<p>Ihre ersten 30 übersetzten E-Mails sind kostenlos. Danach schaltet der einmalige Kauf <strong>Mailkin Translator Lifetime</strong> unbegrenzte Übersetzungen frei, ohne Abo. Bereits übersetzte E-Mails bleiben übersetzt. Siehe <a href=\"{p}/buy/\">Preise</a>.</p>"
+        "<p>Deine ersten 30 übersetzten E-Mails sind kostenlos. Danach schaltet der einmalige Kauf <strong>Mailkin Translator Lifetime</strong> unbegrenzte Übersetzungen frei, ohne Abo. Bereits übersetzte E-Mails bleiben übersetzt. Siehe <a href=\"{p}/buy/\">Preise</a>.</p>"
       ],
       [
         "Lizenzschlüssel (gekauft auf mailkin.app)",
-        "<ul><li><strong>Freischalten:</strong> Öffnen Sie Mailkin, klicken Sie auf <strong>Freischalten</strong>, fügen Sie den Lizenzschlüssel aus Ihrer Kauf-E-Mail ein und klicken Sie auf <strong>Aktivieren</strong>. Fügen Sie den ganzen Schlüssel ein, beginnend mit <code>MK1-</code>.</li><li><strong>Weiterer Mac:</strong> Geben Sie denselben Schlüssel auf jedem Mac ein, den Sie persönlich verwenden.</li><li><strong>Schlüssel verloren?</strong> Schreiben Sie uns von der Adresse, mit der Sie gekauft haben, und wir schicken ihn erneut.</li><li><strong>Rückerstattung</strong> innerhalb von 14 Tagen: siehe <a href=\"/refunds/\">Rückerstattungsrichtlinie</a>.</li></ul>"
+        "<ul><li><strong>Freischalten:</strong> Öffne Mailkin, klicke auf <strong>Freischalten</strong>, füge den Lizenzschlüssel aus deiner Kauf-E-Mail ein und klicke auf <strong>Aktivieren</strong>. Füge den ganzen Schlüssel ein, beginnend mit <code>MK1-</code>.</li><li><strong>Weiterer Mac:</strong> Gib denselben Schlüssel auf jedem Mac ein, den du persönlich verwendest.</li><li><strong>Schlüssel verloren?</strong> Schreibe uns von der Adresse, mit der du gekauft hast, und wir schicken ihn erneut.</li><li><strong>Rückerstattung</strong> innerhalb von 14 Tagen: siehe <a href=\"/refunds/\">Rückerstattungsrichtlinie</a>.</li></ul>"
       ],
       [
         "Käufe im App Store",
-        "<p>Auf einem anderen Mac oder über die Familienfreigabe gekauft? Öffnen Sie Mailkin, klicken Sie auf <strong>Freischalten</strong> und dann auf <strong>Käufe wiederherstellen</strong>.</p><p>Für Rückerstattungen nutzen Sie <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>, da Apple die Zahlungen im App Store abwickelt.</p>"
+        "<p>Auf einem anderen Mac oder über die Familienfreigabe gekauft? Öffne Mailkin, klicke auf <strong>Freischalten</strong> und dann auf <strong>Käufe wiederherstellen</strong>.</p><p>Für Rückerstattungen nutze <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>, da Apple die Zahlungen im App Store abwickelt.</p>"
       ],
       [
         "Mailkin entfernen",
-        "<p>Deaktivieren Sie Mailkin unter <strong>Mail › Einstellungen › Erweiterungen</strong> und legen Sie Mailkin dann in den Papierkorb. Ihre E-Mails sind davon nicht betroffen: Mailkin verändert die E-Mails in Ihrem Postfach nie.</p>"
+        "<p>Deaktiviere Mailkin unter <strong>Mail › Einstellungen › Erweiterungen</strong> und lege Mailkin dann in den Papierkorb. Deine E-Mails sind davon nicht betroffen: Mailkin verändert die E-Mails in deinem Postfach nie.</p>"
       ]
     ],
-    "faqLink": "Sie suchen allgemeine Fragen? Siehe <a href=\"{p}/faq/\">FAQ</a>."
+    "faqLink": "Du suchst allgemeine Fragen? Siehe <a href=\"{p}/faq/\">FAQ</a>."
   },
   "faq": {
     "title": "Mailkin FAQ: E-Mails in Apple Mail übersetzen",
@@ -322,15 +322,15 @@
     "items": [
       [
         "Was ist Mailkin?",
-        "Mailkin ist eine Mac-App, die Apple Mail um automatische Übersetzung erweitert. Wenn Sie eine E-Mail in einer anderen Sprache öffnen, zeigt Mailkin sie an Ort und Stelle in Ihrer Sprache an, das Original ist nur einen Klick entfernt."
+        "Mailkin ist eine Mac-App, die Apple Mail um automatische Übersetzung erweitert. Wenn du eine E-Mail in einer anderen Sprache öffnest, zeigt Mailkin sie an Ort und Stelle in deiner Sprache an, das Original ist nur einen Klick entfernt."
       ],
       [
         "Kann Apple Mail E-Mails von sich aus übersetzen?",
-        "Nur Stück für Stück. In Mail auf dem Mac können Sie Text markieren, bei gedrückter Ctrl-Taste darauf klicken und „Übersetzen“ wählen. Die Übersetzung der Auswahl erscheint dann in einem kleinen Fenster. Mailkin übersetzt die ganze E-Mail automatisch beim Öffnen und behält ihre Formatierung bei."
+        "Nur Stück für Stück. In Mail auf dem Mac kannst du Text markieren, bei gedrückter Ctrl-Taste darauf klicken und „Übersetzen“ wählen. Die Übersetzung der Auswahl erscheint dann in einem kleinen Fenster. Mailkin übersetzt die ganze E-Mail automatisch beim Öffnen und behält ihre Formatierung bei."
       ],
       [
         "Werden meine E-Mails zum Übersetzen irgendwohin gesendet?",
-        "Nein. Mailkin nutzt die integrierte Übersetzung von Apple, die auf Ihrem Mac läuft. Ihre E-Mails werden weder an Mailkin noch an Apple oder einen Übersetzungsdienst gesendet, und es gibt kein Konto."
+        "Nein. Mailkin nutzt die integrierte Übersetzung von Apple, die auf deinem Mac läuft. Deine E-Mails werden weder an Mailkin noch an Apple oder einen Übersetzungsdienst gesendet, und es gibt kein Konto."
       ],
       [
         "Welche Sprachen übersetzt Mailkin?",
@@ -338,7 +338,7 @@
       ],
       [
         "Funktioniert es offline?",
-        "Ja. macOS lädt jede ausgewählte Sprache einmalig von Apple. Danach funktioniert die Übersetzung ohne Internetverbindung. Eine Ausnahme: Eine E-Mail mit Anhängen, die Mail nicht vollständig auf Ihrem Mac gespeichert hat, bleibt in der Originalsprache, bis Sie wieder online sind."
+        "Ja. macOS lädt jede ausgewählte Sprache einmalig von Apple. Danach funktioniert die Übersetzung ohne Internetverbindung. Eine Ausnahme: Eine E-Mail mit Anhängen, die Mail nicht vollständig auf deinem Mac gespeichert hat, bleibt in der Originalsprache, bis du wieder online bist."
       ],
       [
         "Verändert Mailkin die E-Mails in meinem Postfach?",
@@ -346,35 +346,39 @@
       ],
       [
         "Funktioniert es mit Gmail, Outlook oder iCloud?",
-        "Ja, solange Sie diesen Account in Apple Mail auf Ihrem Mac lesen. Mailkin übersetzt E-Mails aus jedem Account, der in Mail hinzugefügt ist."
+        "Ja, solange du diesen Account in Apple Mail auf deinem Mac liest. Mailkin übersetzt E-Mails aus jedem Account, der in Mail hinzugefügt ist."
       ],
       [
         "Übersetzt Mailkin E-Mails, die ich schreibe oder beantworte?",
-        "Noch nicht. Mailkin übersetzt die E-Mails, die Sie erhalten."
+        "Noch nicht. Mailkin übersetzt die E-Mails, die du erhältst."
       ],
       [
         "Kann ich die Übersetzung für manche E-Mails oder Absender abschalten?",
-        "Ja. Legen Sie über „Optionen“ im Banner einer E-Mail fest, ob diese E-Mail oder dieser Absender immer oder nie übersetzt wird, und bestimmen Sie für jede Sprache, ob Mailkin automatisch übersetzt, nur auf Wunsch oder nie."
+        "Ja. Lege über „Optionen“ im Banner einer E-Mail fest, ob diese E-Mail oder dieser Absender immer oder nie übersetzt wird, und bestimme für jede Sprache, ob Mailkin automatisch übersetzt, nur auf Wunsch oder nie."
       ],
       [
         "Warum öffnen sich E-Mails mit Anhängen mit Mailkin langsamer?",
-        "Um eine E-Mail mit Anhängen an eine Erweiterung wie Mailkin zu übergeben, lädt Apple Mail die ganze E-Mail bei jedem Öffnen erneut von Ihrem Mailserver, obwohl bereits eine Kopie vorhanden ist. Bei kleinen Anhängen merken Sie das nicht. Bei großen Anhängen oder einer langsamen Verbindung kann das Öffnen einige Sekunden dauern. E-Mails ohne Anhänge sind nicht betroffen. So arbeitet Mail mit jeder Erweiterung dieser Art; Mailkin selbst ist in Sekundenbruchteilen fertig."
+        "Um eine E-Mail mit Anhängen an eine Erweiterung wie Mailkin zu übergeben, lädt Apple Mail die ganze E-Mail bei jedem Öffnen erneut von deinem Mailserver, obwohl bereits eine Kopie vorhanden ist. Bei kleinen Anhängen merkst du das nicht. Bei großen Anhängen oder einer langsamen Verbindung kann das Öffnen einige Sekunden dauern. E-Mails ohne Anhänge sind nicht betroffen. So arbeitet Mail mit jeder Erweiterung dieser Art; Mailkin selbst ist in Sekundenbruchteilen fertig."
       ],
       [
         "Mailkin übersetzt nach einem Update nicht mehr. Was tun?",
-        "Beenden Sie Mail und öffnen Sie es erneut. Wird Mailkin aktualisiert, während Mail geöffnet ist, verwendet Mail es erst nach einem Neustart wieder, obwohl Mailkin weiterhin als aktiviert angezeigt wird. Mailkin erinnert Sie daran, wenn das passiert. Wurde es aktualisiert, während es geschlossen war, sehen Sie die Erinnerung beim nächsten Öffnen von Mailkin."
+        "Beende Mail und öffne es erneut. Wird Mailkin aktualisiert, während Mail geöffnet ist, verwendet Mail es erst nach einem Neustart wieder, obwohl Mailkin weiterhin als aktiviert angezeigt wird. Mailkin erinnert dich daran, wenn das passiert. Wurde es aktualisiert, während es geschlossen war, siehst du die Erinnerung beim nächsten Öffnen von Mailkin."
       ],
       [
         "Was kostet Mailkin?",
-        "Ihre ersten 30 übersetzten E-Mails sind kostenlos. Danach schaltet ein einmaliger Kauf für 14,99 € / 14,99 US$ unbegrenzte Übersetzungen frei. Es gibt kein Abo. Siehe <a href=\"{p}/buy/\">Preise</a>."
+        "Deine ersten 30 übersetzten E-Mails sind kostenlos. Danach schaltet ein einmaliger Kauf für 14,99 € / 14,99 US$ unbegrenzte Übersetzungen frei. Es gibt kein Abo. Siehe <a href=\"{p}/buy/\">Preise</a>."
       ],
       [
         "Was brauche ich dafür?",
         "Einen Mac mit macOS 26 oder neuer und Apple Mail. Mailkin läuft nicht auf iPhone oder iPad."
       ],
       [
+        "Warum braucht Mailkin macOS 26?",
+        "Mailkin übersetzt direkt in Mail, ohne ein Fenster zu öffnen. Erst macOS 26 erlaubt Apps, Apples Übersetzung auf dem Gerät so zu nutzen. Ältere macOS-Versionen übersetzen nur aus einem sichtbaren Fenster heraus, und so ein Fenster hat eine Mail-Erweiterung nicht."
+      ],
+      [
         "Wo bekomme ich Mailkin?",
-        "Laden Sie es von mailkin.app herunter, oder holen Sie es sich im Mac App Store."
+        "Lade es von mailkin.app herunter, oder hole es dir im Mac App Store."
       ],
       [
         "Wie erhalte ich eine Rückerstattung?",
@@ -385,6 +389,6 @@
   "notFound": {
     "title": "Seite nicht gefunden | Mailkin",
     "h1": "Seite nicht gefunden",
-    "text": "Diese Seite existiert nicht. Versuchen Sie es mit der <a href=\"{p}/\">Startseite</a> oder dem <a href=\"{p}/support/\">Support</a>."
+    "text": "Diese Seite existiert nicht. Versuche es mit der <a href=\"{p}/\">Startseite</a> oder dem <a href=\"{p}/support/\">Support</a>."
   }
 }

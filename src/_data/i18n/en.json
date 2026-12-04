@@ -205,6 +205,7 @@
       ["Mailkin stopped translating after an update. What do I do?", "Quit Mail and open it again. When Mailkin is updated while Mail is open, Mail stops using it until it restarts, even though it still shows Mailkin as turned on. Mailkin reminds you when this happens. If it was updated while closed, you'll see the reminder the next time you open Mailkin."],
       ["How much does Mailkin cost?", "Your first 30 translated emails are free. After that, a one-time purchase of €14.99 / US$14.99 unlocks unlimited translation. There is no subscription. See <a href=\"{p}/buy/\">Pricing</a>."],
       ["What do I need to use it?", "A Mac with macOS 26 or later and Apple Mail. Mailkin doesn't run on iPhone or iPad."],
+      ["Why does Mailkin need macOS 26?", "Mailkin translates right inside Mail without opening a window, and macOS 26 is the first version that lets an app use Apple's on-device translation that way. Earlier versions of macOS translate only from a window shown on screen, which a Mail extension doesn't have."],
       ["Where can I get Mailkin?", "Download it from mailkin.app, or get it on the Mac App Store."],
       ["How do I get a refund?", "Purchases from mailkin.app can be refunded in full within 14 days; see the <a href=\"/refunds/\">Refund Policy</a>. App Store purchases are refunded by Apple."]
     ]
