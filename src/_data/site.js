@@ -77,7 +77,7 @@ const site = {
   languageCount: languages.length,
   appStoreId: "6835083704",
   appStoreUrl: "https://apps.apple.com/app/id6835083704?mt=12",
-  appStoreLive: false, // flip when the App Store version is live: shows badges and adds the listing to structured data
+  appStoreLive: true, // the App Store version is live (since 1.0.7): shows badges and adds the listing to structured data
   supportEmail: "macapps.support@icloud.com",
   author: "Dmitry Skorinko",
   languages,

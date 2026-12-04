@@ -11,7 +11,7 @@
   "cta": {
     "download": "Mac版をダウンロード",
     "pricing": "買い切り14.99ユーロ · 料金",
-    "note": "無料でダウンロード：最初の30通は無料で翻訳でき、その後は1回の購入で使えます。macOS 26以降が必要です。Mac App Storeでも近日配信予定です。",
+    "note": "無料でダウンロード：最初の30通は無料で翻訳でき、その後は1回の購入で使えます。macOS 26以降が必要です。Mac App Storeでも配信中です。",
     "appStoreAlt": "Mac App Storeからダウンロード",
     "bandTitle": "次に届く外国語のメールを、あなたの言語で",
     "bandText": "Mailkinをダウンロードしてメールアプリでオンにし、メッセージを開くだけ。最初の30通の翻訳は無料です。"
@@ -157,7 +157,7 @@
     ],
     "waysTitle": "2つの購入方法",
     "wayWeb": "<strong>このウェブサイトから</strong>：mailkin.appからMailkinをダウンロードし、ライセンスキーでロックを解除します。注文手続きは、オンライン販売代理店であり、これらの注文の販売者（Merchant of Record）であるPaddle.comが行います。",
-    "wayStore": "<strong>Mac App Storeから</strong>（近日配信予定）：App Store版の中でMailkin Translator Lifetimeを購入します。支払いはAppleが処理し、ファミリー共有で共有できます。",
+    "wayStore": "<strong>Mac App Storeから</strong>：App Store版の中でMailkin Translator Lifetimeを購入します。支払いはAppleが処理し、ファミリー共有で共有できます。",
     "smallKeys": "ライセンスキーで解除できるのはmailkin.appからダウンロードした版、App Storeでの購入で解除できるのはApp Store版です。購入を両者の間で移すことはできません。",
     "smallTerms": "macOS 26以降が必要です。購入により、<a href=\"/terms/\">利用規約</a>と<a href=\"/refunds/\">返金ポリシー</a>に同意したものとみなされます。お問い合わせ：<a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>。",
     "js": {
@@ -205,7 +205,7 @@
       ["アップデート後にMailkinが翻訳しなくなりました。どうすればいいですか？", "メールを終了してから、もう一度開いてください。メールを開いている間にMailkinがアップデートされると、メールは再起動するまでMailkinを使わなくなります。Mailkinがオンと表示されたままでも同じです。この状態になるとMailkinがお知らせします。Mailkinを閉じている間にアップデートされた場合は、次にMailkinを開いたときにお知らせが表示されます。"],
       ["Mailkinの料金はいくらですか？", "最初の30通の翻訳は無料です。その後は14.99ユーロ / 14.99米ドルの買い切りで、無制限に翻訳できます。サブスクリプションはありません。<a href=\"{p}/buy/\">料金</a>をご覧ください。"],
       ["使うには何が必要ですか？", "macOS 26以降を搭載したMacとApple Mailです。MailkinはiPhoneやiPadでは動作しません。"],
-      ["Mailkinはどこで入手できますか？", "mailkin.appからダウンロードできます。Mac App Storeでも近日配信予定です。"],
+      ["Mailkinはどこで入手できますか？", "mailkin.appからダウンロードするか、Mac App Storeで入手できます。"],
       ["返金を受けるには？", "mailkin.appでの購入は、14日以内なら全額返金できます。<a href=\"/refunds/\">返金ポリシー</a>をご覧ください。App Storeでの購入はAppleが返金を行います。"]
     ]
   },

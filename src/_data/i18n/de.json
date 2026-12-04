@@ -26,7 +26,7 @@
   "cta": {
     "download": "Für Mac laden",
     "pricing": "Einmalig 14,99 € · Preise",
-    "note": "Kostenloser Download: 30 übersetzte E-Mails gratis, danach ein einmaliger Kauf. Erfordert macOS 26 oder neuer. Bald auch im Mac App Store.",
+    "note": "Kostenloser Download: 30 übersetzte E-Mails gratis, danach ein einmaliger Kauf. Erfordert macOS 26 oder neuer. Auch im Mac App Store.",
     "appStoreAlt": "Laden im Mac App Store",
     "bandTitle": "Lesen Sie Ihre nächste fremdsprachige E-Mail in Ihrer Sprache",
     "bandText": "Laden Sie Mailkin herunter, aktivieren Sie es in Mail und öffnen Sie eine E-Mail. Ihre ersten 30 übersetzten E-Mails sind kostenlos."
@@ -263,7 +263,7 @@
     ],
     "waysTitle": "Zwei Wege zum Kauf",
     "wayWeb": "<strong>Über diese Website</strong>: Laden Sie Mailkin von mailkin.app herunter und schalten Sie es mit einem Lizenzschlüssel frei. Unser Bestellprozess wird von unserem Online-Händler Paddle.com abgewickelt, der als Merchant of Record für diese Bestellungen auftritt.",
-    "wayStore": "<strong>Über den Mac App Store</strong> (bald verfügbar): Kaufen Sie Mailkin Translator Lifetime in der App-Store-Version. Die Zahlung wickelt Apple ab, und der Kauf lässt sich über die Familienfreigabe teilen.",
+    "wayStore": "<strong>Über den Mac App Store</strong>: Kaufen Sie Mailkin Translator Lifetime in der App-Store-Version. Die Zahlung wickelt Apple ab, und der Kauf lässt sich über die Familienfreigabe teilen.",
     "smallKeys": "Ein Lizenzschlüssel schaltet die Version von mailkin.app frei, ein App-Store-Kauf die App-Store-Version. Käufe lassen sich nicht zwischen beiden übertragen.",
     "smallTerms": "Erfordert macOS 26 oder neuer. Mit dem Kauf stimmen Sie den <a href=\"/terms/\">AGB</a> und der <a href=\"/refunds/\">Rückerstattungsrichtlinie</a> zu. Fragen: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {
@@ -374,7 +374,7 @@
       ],
       [
         "Wo bekomme ich Mailkin?",
-        "Laden Sie es von mailkin.app herunter. Bald ist es auch im Mac App Store erhältlich."
+        "Laden Sie es von mailkin.app herunter, oder holen Sie es sich im Mac App Store."
       ],
       [
         "Wie erhalte ich eine Rückerstattung?",

@@ -26,7 +26,7 @@
   "cta": {
     "download": "Télécharger pour Mac",
     "pricing": "14,99 € en achat unique · Tarifs",
-    "note": "Téléchargement gratuit : 30 e-mails traduits offerts, puis un achat unique. Nécessite macOS 26 ou version ultérieure. Bientôt sur le Mac App Store.",
+    "note": "Téléchargement gratuit : 30 e-mails traduits offerts, puis un achat unique. Nécessite macOS 26 ou version ultérieure. Aussi sur le Mac App Store.",
     "appStoreAlt": "Télécharger dans le Mac App Store",
     "bandTitle": "Lisez votre prochain e-mail étranger dans votre langue",
     "bandText": "Téléchargez Mailkin, activez-le dans Mail et ouvrez un e-mail. Vos 30 premiers e-mails traduits sont gratuits."
@@ -263,7 +263,7 @@
     ],
     "waysTitle": "Deux façons d’acheter",
     "wayWeb": "<strong>Sur ce site</strong> : téléchargez Mailkin depuis mailkin.app et débloquez-le avec une clé de licence. Notre processus de commande est géré par notre revendeur en ligne Paddle.com, qui est le Merchant of Record pour ces commandes.",
-    "wayStore": "<strong>Sur le Mac App Store</strong> (bientôt) : achetez Mailkin Translator Lifetime dans la version App Store. Apple gère ce paiement, et l’achat peut être partagé grâce au partage familial.",
+    "wayStore": "<strong>Sur le Mac App Store</strong> : achetez Mailkin Translator Lifetime dans la version App Store. Apple gère ce paiement, et l’achat peut être partagé grâce au partage familial.",
     "smallKeys": "Une clé de licence débloque la version téléchargée sur mailkin.app ; un achat sur l’App Store débloque la version App Store. Les achats ne sont pas transférables de l’une à l’autre.",
     "smallTerms": "Nécessite macOS 26 ou version ultérieure. En achetant, vous acceptez les <a href=\"/terms/\">Conditions</a> et la <a href=\"/refunds/\">Politique de remboursement</a>. Questions : <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {
@@ -374,7 +374,7 @@
       ],
       [
         "Où obtenir Mailkin ?",
-        "Téléchargez-le sur mailkin.app. Il arrive bientôt sur le Mac App Store."
+        "Téléchargez-le sur mailkin.app ou obtenez-le sur le Mac App Store."
       ],
       [
         "Comment obtenir un remboursement ?",

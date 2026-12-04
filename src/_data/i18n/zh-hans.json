@@ -11,7 +11,7 @@
   "cta": {
     "download": "下载 Mac 版",
     "pricing": "一次性 14.99 欧元 · 价格",
-    "note": "免费下载：前 30 封翻译的邮件免费，之后一次性购买。需要 macOS 26 或更高版本。即将登陆 Mac App Store。",
+    "note": "免费下载：前 30 封翻译的邮件免费，之后一次性购买。需要 macOS 26 或更高版本。也可在 Mac App Store 获取。",
     "appStoreAlt": "在 Mac App Store 下载",
     "bandTitle": "下一封外语邮件，用你的语言阅读",
     "bandText": "下载 Mailkin，在“邮件”中打开它，然后打开一封邮件。前 30 封翻译的邮件免费。"
@@ -157,7 +157,7 @@
     ],
     "waysTitle": "两种购买方式",
     "wayWeb": "<strong>通过本网站</strong>：从 mailkin.app 下载 Mailkin，并用许可证密钥解锁。我们的订单流程由在线经销商 Paddle.com 处理，Paddle.com 是这些订单的记录商家（Merchant of Record）。",
-    "wayStore": "<strong>通过 Mac App Store</strong>（即将推出）：在 App Store 版本内购买 Mailkin Translator Lifetime。该付款由 Apple 处理，并可通过“家人共享”共享。",
+    "wayStore": "<strong>通过 Mac App Store</strong>：在 App Store 版本内购买 Mailkin Translator Lifetime。该付款由 Apple 处理，并可通过“家人共享”共享。",
     "smallKeys": "许可证密钥用于解锁从 mailkin.app 下载的版本；App Store 购买用于解锁 App Store 版本。两者之间的购买不能互相转移。",
     "smallTerms": "需要 macOS 26 或更高版本。购买即表示你同意<a href=\"/terms/\">条款</a>和<a href=\"/refunds/\">退款政策</a>。如有疑问：<a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>。",
     "js": {
@@ -205,7 +205,7 @@
       ["更新后 Mailkin 不再翻译了，怎么办？", "退出“邮件”并重新打开。如果在“邮件”打开时更新了 Mailkin，“邮件”会在重新启动前停止使用它，即使仍显示 Mailkin 已开启。发生这种情况时，Mailkin 会提醒你。如果 Mailkin 是在关闭时更新的，你会在下次打开 Mailkin 时看到提醒。"],
       ["Mailkin 多少钱？", "前 30 封翻译的邮件免费。之后，一次性购买 14.99 欧元 / 14.99 美元即可解锁无限翻译，无需订阅。请参阅<a href=\"{p}/buy/\">价格</a>。"],
       ["使用它需要什么？", "一台运行 macOS 26 或更高版本的 Mac 和 Apple Mail。Mailkin 不能在 iPhone 或 iPad 上运行。"],
-      ["在哪里可以获取 Mailkin？", "从 mailkin.app 下载。即将登陆 Mac App Store。"],
+      ["在哪里可以获取 Mailkin？", "从 mailkin.app 下载，或在 Mac App Store 获取。"],
       ["如何退款？", "在 mailkin.app 购买的，可在 14 天内获得全额退款；请参阅<a href=\"/refunds/\">退款政策</a>。App Store 购买由 Apple 负责退款。"]
     ]
   },

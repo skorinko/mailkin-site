@@ -6,7 +6,7 @@ description: "Read school newsletters, teacher messages and emails from relative
 layout: article.njk
 updated: 2026-11-20
 faqItems:
-  - ["Can the whole family use one Mailkin purchase?", "A license is per person and covers every Mac that person uses. The App Store version will support Family Sharing once it's available."]
+  - ["Can the whole family use one Mailkin purchase?", "A license from mailkin.app is per person and covers every Mac that person uses. A purchase in the App Store version can be shared with your family through Family Sharing."]
   - ["Will Mailkin translate school newsletters with pictures and links?", "Yes. Newsletters are translated in place, keeping images, links and layout, with a banner showing the original language."]
   - ["Can I reply to the teacher in their language?", "Mailkin doesn't translate emails you write yet. You can draft your reply and use the Translate command in macOS."]
 ---
@@ -42,6 +42,6 @@ On Friday afternoon the school sends its weekly newsletter in French. It has a p
 - **Replies aren't translated.** Mailkin translates emails you receive. To reply to a teacher, draft your message and use the Translate command in macOS. A short reply in simple words is usually understood well.
 - **Official documents need care.** Machine translation is for understanding. For school contracts, medical forms or official records, get a professional translation where accuracy matters.
 - **Mac only**, in Apple Mail on macOS 26 or later, with iCloud, Gmail, Outlook or Exchange, and IMAP accounts.
-- **Licensing.** 30 translated emails are free, then €14.99 / US$14.99 once per person, for every Mac you use. The App Store version will support Family Sharing once it's live.
+- **Licensing.** 30 translated emails are free, then €14.99 / US$14.99 once per person, for every Mac you use. A purchase in the App Store version is shared through Family Sharing.
 
 See the [list of languages](/languages/), [translating French email](/translate/french-email/), or the [guide to translating email in Apple Mail](/guides/translate-email-apple-mail-mac/).

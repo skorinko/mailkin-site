@@ -11,7 +11,7 @@
   "cta": {
     "download": "Baixar para Mac",
     "pricing": "€ 14,99 uma vez · Preço",
-    "note": "Download gratuito: 30 e-mails traduzidos grátis e depois uma compra única. Requer macOS 26 ou posterior. Em breve na Mac App Store.",
+    "note": "Download gratuito: 30 e-mails traduzidos grátis e depois uma compra única. Requer macOS 26 ou posterior. Também na Mac App Store.",
     "appStoreAlt": "Baixar na Mac App Store",
     "bandTitle": "Leia seu próximo e-mail estrangeiro no seu idioma",
     "bandText": "Baixe o Mailkin, ative-o no Mail e abra um e-mail. Seus primeiros 30 e-mails traduzidos são grátis."
@@ -157,7 +157,7 @@
     ],
     "waysTitle": "Duas formas de comprar",
     "wayWeb": "<strong>Neste site</strong>: baixe o Mailkin em mailkin.app e desbloqueie com uma chave de licença. Nosso processo de pedidos é realizado pela nossa revendedora online Paddle.com, que é a Merchant of Record (vendedora oficial) desses pedidos.",
-    "wayStore": "<strong>Na Mac App Store</strong> (em breve): compre o Mailkin Translator Lifetime dentro da versão da App Store. A Apple processa esse pagamento, e a compra pode ser compartilhada pelo Compartilhamento Familiar.",
+    "wayStore": "<strong>Na Mac App Store</strong>: compre o Mailkin Translator Lifetime dentro da versão da App Store. A Apple processa esse pagamento, e a compra pode ser compartilhada pelo Compartilhamento Familiar.",
     "smallKeys": "Uma chave de licença desbloqueia a versão baixada em mailkin.app; uma compra na App Store desbloqueia a versão da App Store. As compras não podem ser transferidas de uma para a outra.",
     "smallTerms": "Requer macOS 26 ou posterior. Ao comprar, você concorda com os <a href=\"/terms/\">Termos</a> e a <a href=\"/refunds/\">Política de reembolso</a>. Dúvidas: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {
@@ -205,7 +205,7 @@
       ["O Mailkin parou de traduzir depois de uma atualização. O que faço?", "Encerre o Mail e abra-o de novo. Quando o Mailkin é atualizado com o Mail aberto, o Mail deixa de usá-lo até ser reiniciado, mesmo continuando a mostrar o Mailkin como ativado. O Mailkin avisa quando isso acontece. Se ele foi atualizado enquanto estava fechado, você verá o aviso na próxima vez que abrir o Mailkin."],
       ["Quanto custa o Mailkin?", "Seus primeiros 30 e-mails traduzidos são grátis. Depois disso, uma compra única de € 14,99 / US$ 14,99 libera traduções ilimitadas. Não há assinatura. Veja o <a href=\"{p}/buy/\">Preço</a>."],
       ["Do que eu preciso para usar?", "Um Mac com macOS 26 ou posterior e o Apple Mail. O Mailkin não funciona no iPhone nem no iPad."],
-      ["Onde posso baixar o Mailkin?", "Baixe em mailkin.app. Em breve ele também estará na Mac App Store."],
+      ["Onde posso baixar o Mailkin?", "Baixe em mailkin.app ou obtenha na Mac App Store."],
       ["Como peço um reembolso?", "Compras feitas em mailkin.app podem ser reembolsadas integralmente em até 14 dias; veja a <a href=\"/refunds/\">Política de reembolso</a>. Compras na App Store são reembolsadas pela Apple."]
     ]
   },

@@ -22,7 +22,7 @@ crumbs: [{ name: "Press kit" }]
       <tr><th scope="row">Languages</th><td>{{ site.languageCount }}: {% for c in site.languages %}{{ c | langName("en") }}{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
       <tr><th scope="row">App languages</th><td>{% for l in site.locales %}{{ l.name }}{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
       <tr><th scope="row">Price</th><td>Free download with {{ site.freeEmails }} translated emails; then Mailkin Translator Lifetime, €{{ site.price.eur }} / US${{ site.price.usd }} one-time. No subscription.</td></tr>
-      <tr><th scope="row">Availability</th><td>Direct download from mailkin.app; Mac App Store coming soon</td></tr>
+      <tr><th scope="row">Availability</th><td>Direct download from mailkin.app, and on the <a href="{{ site.appStoreUrl }}">Mac App Store</a></td></tr>
       <tr><th scope="row">Contact</th><td><a href="mailto:{{ site.supportEmail }}">{{ site.supportEmail }}</a></td></tr>
     </tbody>
   </table></div>
