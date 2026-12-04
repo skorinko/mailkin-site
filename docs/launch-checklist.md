@@ -14,7 +14,7 @@ Tick as you go. Copy for every post lives in [launch-kit.md](launch-kit.md), pit
 
 Copy this block into each day below, or just do it alongside.
 
-- [ ] **Reddit (15 min):** open r/macapps, r/MacOS and r/applehelp sorted by New. Upvote posts that are genuinely useful. Write 2 helpful comments (answer a question, share a tip, give feedback on someone's app), in your own words. The account needs 200+ total Reddit karma by early February; r/macapps mods remove farmed or AI-sounding comments, so quality over quantity.
+- [ ] **Reddit (15 min):** open r/macapps, r/MacOS, r/apple and r/applehelp sorted by New. Upvote posts that are genuinely useful. Write 2 helpful comments (answer a question, share a tip, give feedback on someone's app), in your own words. The account needs 200+ total Reddit karma by early February; r/macapps mods remove farmed or AI-sounding comments, so quality over quantity.
 - [ ] **Product Hunt (10 min):** open today's launches. Upvote the ones you'd actually use. Leave 2–3 specific comments on Mac, email or productivity launches (a question or concrete feedback, not "Congrats!"). Follow the makers you comment on.
 - [ ] **Hacker News (5 min):** read /show and /new. Upvote what you like; 1 thoughtful comment when you have something real to add.
 - [ ] **Mastodon / Bluesky / X (10 min):** follow 5–10 Mac developers and Mac writers (names in press-contacts.md), reply to 2–3 of their posts with something useful.
@@ -38,7 +38,7 @@ Copy this block into each day below, or just do it alongside.
 - [x] r/MacOS rules read: promotion only on Saturdays (UTC), Mac App Store apps only. Post planned for Sat 19 Dec.
 - [x] Product Hunt launch guide read: rules and limits are in launch-kit.md › Product Hunt.
 - [x] Show HN guidelines read: write the post and comment entirely by hand (no AI, not even editing); see launch-kit.md › Hacker News.
-- [ ] Read and save the current self-promotion rules: r/apple (self-promo thread only). Note any minimum karma you need by 14 Dec.
+- [x] r/apple rules read: Sundays only, after 5+ genuine r/apple comments in the past month. Post planned for Sun 10 Jan 2027. Note any minimum karma you need by 14 Dec.
 - [ ] Daily routine.
 
 ## Sat 5 Dec — demo video
@@ -177,5 +177,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] **20 Dec – 4 Jan:** no new posts. Daily routine at a lighter pace, answer threads, collect user quotes (with permission).
 - [ ] **Tue 5 Jan:** press and YouTube follow-ups ("apps for your new Mac"), localized pitches that weren't ready, January follow-up email from press-contacts.md.
 - [ ] **Week of 5 Jan:** Indie Hackers retrospective with real numbers.
+- [ ] **Until 10 Jan:** at least 2–3 genuine comments a week in r/apple, none about Mailkin (needed: 5+ in the past month, spread out).
+- [ ] **Sun 10 Jan 2027:** r/apple self-post about Mailkin (Sundays only; real description, not a bare link; see launch-kit.md › Reddit).
 - [ ] **From about 2 Feb 2027** (u/skorinko 60+ days, 200+ karma): r/macapps main-feed post, Lifetime flair, Trust: MAS. Earlier if Mailkin finishes top 3 in the December App Pile.
 - [ ] **Next hook:** ship outgoing-mail translation as 1.2 and announce it to everyone who covered or replied.

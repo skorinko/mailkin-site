@@ -154,6 +154,8 @@ Kept in [saved-replies.md](saved-replies.md): the macOS 26 requirement, turning 
   >
   > Happy to answer questions about how MailKit extensions work.
 
+**r/apple rules (read 4 Dec 2026).** Developers may self-promote on **Sundays only**, as a self-post with real information about the app (a bare link is removed). You must be an active participant: at least 5 posts or comments in r/apple in the past month that aren't about your app, spread out naturally (a burst right before posting doesn't count), and no more than 10% of your activity may be self-promotion. Promo every week, or an account used only for promotion, means an immediate ban. Titles: at least four words, not misleading, no all-caps. Planned for **Sun 10 Jan 2027**, when people are setting up new Macs from the holidays; comment in r/apple 2–3 times a week from now until then.
+
 **Answering existing threads** (r/applehelp, r/MacOS, r/expats, r/germany, r/japanlife, Apple Community) — only where someone asks how to translate email on a Mac; answer the question fully first:
 > On a Mac, Mail can translate selected text: select it, Control-click, choose Translate. It's one selection at a time in a pop-up. If you want whole emails translated automatically, there are Mail extensions for that. Disclosure: I make one, Mailkin (mailkin.app), which does it on-device. Outlook for Mac also has a built-in translator if you use Outlook.
 
