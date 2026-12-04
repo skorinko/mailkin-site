@@ -27,7 +27,7 @@ Copy this block into each day below, or just do it alongside.
 - [x] Product Hunt: update your existing Veteran profile (real name, photo, headline "Developer of Mailkin", about, links to mailkin.app and your socials). Follow the Mac and Productivity topics.
 - Create accounts, all with the same handle and photo. Bio: canonical one-liner + "developer of Mailkin".
   - [x] Reddit
-  - [ ] Hacker News
+  - [x] Hacker News (existing account; fill in "about")
   - [ ] Mastodon (mastodon.social)
   - [ ] Bluesky
   - [ ] X
