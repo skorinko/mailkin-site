@@ -66,7 +66,7 @@ Copy this block into each day below, or just do it alongside.
 
 ## Tue 8 Dec — Product Hunt draft and first directories
 
-- [ ] Create the Product Hunt post as a draft and **schedule it for Tue 15 Dec, 00:01 PT**. Fill tagline, description, 3 launch tags, pricing "Free options", logo, gallery (3+ images), video, first comment. Link: `utm_source=producthunt`. Optional: a Paddle promo code for Product Hunt.
+- [ ] Create the Product Hunt post as a draft and **schedule it for Tue 15 Dec, 00:01 PT**. Fill tagline, description, 3 launch tags, pricing "Free options", logo, gallery (3+ images), video, first comment. Link: `utm_source=producthunt`.
 - [ ] From the pre-launch dashboard, start a Forums thread saying what's coming on 15 Dec, and grab the launch link and badge.
 - [ ] AlternativeTo listing (alternative to Mate Translate, DeepL, Google Translate, Mailbutler, Microsoft Translator).
 - [ ] MacUpdate and Softpedia Mac submissions.

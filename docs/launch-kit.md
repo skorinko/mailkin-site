@@ -83,7 +83,7 @@ Kept in [saved-replies.md](saved-replies.md): the macOS 26 requirement, turning 
 - **Tagline:** Read every email in your language, right in Apple Mail
 - **Launch tags (max 3):** Mac, Email, Productivity
 - **Pricing:** Free options (Product Hunt's term for paid with a free trial or free version)
-- **Promo code (optional):** e.g. "20% off for Product Hunt" (offer text ≤25 chars, code ≤15 chars) as a Paddle discount with an end date. Only works for the direct version.
+- **Promo code:** none (decided 4 Dec).
 - **Logo:** 240×240, PNG, ≤2 MB. **Gallery:** 1270×760, at least 3 images plus the video.
 - **Description (≤500 chars; this one is ~260):**
   > Apple Mail can't translate a whole email. Mailkin can: emails in 25 languages open already translated, in place, with their layout. It runs on your Mac with Apple's on-device translation, so nothing is sent anywhere. 30 emails free, then pay once.
