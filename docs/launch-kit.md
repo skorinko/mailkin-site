@@ -27,7 +27,7 @@ One big channel a day, so every comment gets an answer within minutes.
 |---|---|---|
 | Before 8 Dec | Accounts | Product Hunt, Reddit, Hacker News, Mastodon, Bluesky, X, Indie Hackers, AlternativeTo. Comment usefully for a week before posting your own app. |
 | 8–11 Dec | Listings and press | Directories (AlternativeTo, MacUpdate, Softpedia, awesome-mac PR, Indie Hackers, SaaSHub, Uneed, Peerlist). Press pitches go out on 9–10 Dec; see `press-contacts.md`. |
-| Mon 14 Dec | Social + r/macapps | Social posts with the 10-second clip, pinned. Then the r/macapps post. |
+| Mon 14 Dec | Social + r/macapps App Pile | Social posts with the 10-second clip, pinned. Then the r/macapps App Pile entry (main feed needs a 60-day-old account; see Reddit below). |
 | Tue 15 Dec | Product Hunt | Goes live 00:01 PT (09:01 CET). Stay online all day; answer everything. |
 | Wed 16 Dec | Show HN | Post 14:00–16:00 CET. Link the technical post in the first comment. |
 | Thu 17 Dec | Regional and threads | German forums and subs, V2EX; answer existing "translate email in Mail" threads. |
@@ -113,18 +113,25 @@ Kept in [saved-replies.md](saved-replies.md): the macOS 26 requirement, turning 
 
 ## Reddit
 
-**r/macapps** (check the sub's self-promotion rules and flair first):
-- **Title:** I made Mailkin: emails in other languages open translated in Apple Mail, on-device
-- **Body:**
-  > Developer here. Apple Mail lets you translate a selected sentence, but not a whole email, so I built a Mail extension that does it automatically.
+**r/macapps rules (Phase 4, read 4 Dec 2026).** A main-feed app post needs an account that is 60+ days old with 200+ Reddit karma, a pricing flair, and the labels Problem, Comparison, Pricing and Trust. u/skorinko was created on 4 Dec, so it qualifies from about **2 Feb 2027**. Until then the only place for Mailkin is the monthly **App Pile** megathread: one entry per developer per month, labels Problem, Comparison and Pricing. Other limits: one app post per developer per 30 days (a removed post counts), no promoting your app in other developers' posts, and in request threads only once the account meets the 60-day/200-karma baseline. Mods remove AI-sounding text (em dashes are a named trigger) and farmed karma, so write the entry yourself, in your own words.
+
+**App Pile entry, December thread (Mon 14 Dec).** Rewrite in your own words before posting:
+  > **Mailkin**: emails in other languages open already translated in Apple Mail, on your Mac.
   >
-  > - Emails in the languages you choose open already translated, in place, layout intact
-  > - Apple's on-device translation: nothing is sent anywhere, no account
-  > - 25 languages; Show Original is one click; always/never translate per sender
-  > - Works with every account in Mail (iCloud, Gmail, Outlook, IMAP)
-  > - macOS 26+. 30 emails free, then €14.99 once, no subscription
+  > **Problem:** Apple Mail can translate a selected sentence but not a whole email, so foreign-language mail means copying text into a translator.
   >
-  > It doesn't translate what you write yet. Feedback very welcome: https://mailkin.app/?utm_source=reddit
+  > **Comparison:** vs DeepL and Mate Translate. Mailkin translates the whole email automatically inside Mail when you open it, keeps the layout, links and images, and runs fully on-device with no account. DeepL is better on translation quality for some language pairs and also translates what you write; Mate Translate works in every app, not just Mail. Mailkin covers Apple's 25 on-device languages and needs macOS 26.
+  >
+  > **Pricing:** 30 translated emails free, then €14.99 / US$14.99 once, no subscription. https://mailkin.app/?utm_source=reddit-macapps&utm_campaign=launch-dec26
+  >
+  > Developer here, happy to answer anything.
+
+  Check the competitor claims against their current apps before posting.
+
+**Main-feed post (from about 2 Feb 2027, when u/skorinko has 60+ days and 200+ karma).** Pricing flair: **Lifetime** (any paid option rules out Free; no subscription). Use the four labels above plus:
+  > **Trust:** MAS (link the Mac App Store page, https://apps.apple.com/app/id6835083704, in Pricing)
+
+  or, for the direct version, `Trust: Website, <your LinkedIn URL>, https://mailkin.app/privacy/` (the app is signed and notarized). Or skip the wait: a top-3 finish in December's App Pile also qualifies for the main feed (add 🥇/🥈/🥉 to the end of the title).
 
 **Answering existing threads** (r/applehelp, r/MacOS, r/expats, r/germany, r/japanlife, Apple Community) — only where someone asks how to translate email on a Mac; answer the question fully first:
 > On a Mac, Mail can translate selected text: select it, Control-click, choose Translate. It's one selection at a time in a pop-up. If you want whole emails translated automatically, there are Mail extensions for that. Disclosure: I make one, Mailkin (mailkin.app), which does it on-device. Outlook for Mac also has a built-in translator if you use Outlook.

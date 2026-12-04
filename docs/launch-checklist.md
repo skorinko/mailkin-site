@@ -14,7 +14,7 @@ Tick as you go. Copy for every post lives in [launch-kit.md](launch-kit.md), pit
 
 Copy this block into each day below, or just do it alongside.
 
-- [ ] **Reddit (15 min):** open r/macapps, r/MacOS and r/applehelp sorted by New. Upvote posts that are genuinely useful. Write 2 helpful comments (answer a question, share a tip, give feedback on someone's app).
+- [ ] **Reddit (15 min):** open r/macapps, r/MacOS and r/applehelp sorted by New. Upvote posts that are genuinely useful. Write 2 helpful comments (answer a question, share a tip, give feedback on someone's app), in your own words. The account needs 200+ total Reddit karma by early February; r/macapps mods remove farmed or AI-sounding comments, so quality over quantity.
 - [ ] **Product Hunt (10 min):** open today's launches. Upvote the ones you'd actually use. Leave 2–3 specific comments on Mac, email or productivity launches (a question or concrete feedback, not "Congrats!"). Follow the makers you comment on.
 - [ ] **Hacker News (5 min):** read /show and /new. Upvote what you like; 1 thoughtful comment when you have something real to add.
 - [ ] **Mastodon / Bluesky / X (10 min):** follow 5–10 Mac developers and Mac writers (names in press-contacts.md), reply to 2–3 of their posts with something useful.
@@ -34,7 +34,8 @@ Copy this block into each day below, or just do it alongside.
   - [x] Indie Hackers
   - [ ] AlternativeTo
 - [x] LinkedIn: add Mailkin as a project/position.
-- [ ] Read and save the current self-promotion rules: r/macapps (flair, karma/account-age minimums, posting days), r/MacOS, r/apple (self-promo thread only), Product Hunt launch guidelines, Show HN guidelines. Note any minimum karma you need by 14 Dec.
+- [x] r/macapps rules read: until u/skorinko is 60 days old with 200+ karma (about 2 Feb 2027), Mailkin goes only in the monthly App Pile megathread. Details in launch-kit.md › Reddit.
+- [ ] Read and save the current self-promotion rules: r/MacOS, r/apple (self-promo thread only), Product Hunt launch guidelines, Show HN guidelines. Note any minimum karma you need by 14 Dec.
 - [ ] Daily routine.
 
 ## Sat 5 Dec — demo video
@@ -101,7 +102,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] On a clean Mac user account: download the DMG from the site, install, enable the extension, translate an email, buy with a real card, activate, refund yourself in Paddle.
 - [ ] Open every tracked link once; check PostHog "Mailkin launch" dashboard shows each `utm_source`.
 - [ ] Check the PH draft preview: images, video, links, first comment, time 00:01 PT on 15 Dec.
-- [ ] Write the Mon posts (Mastodon, Bluesky, X, LinkedIn, r/macapps) as drafts with the 10 s clip.
+- [ ] Write the Mon posts (Mastodon, Bluesky, X, LinkedIn, r/macapps App Pile entry) as drafts with the 10 s clip.
 - [ ] Re-read saved-replies.md so the answers are in your head.
 - [ ] Daily routine.
 
@@ -114,12 +115,12 @@ Copy this block into each day below, or just do it alongside.
 
 ---
 
-## Mon 14 Dec — social and r/macapps
+## Mon 14 Dec — social and the r/macapps App Pile
 
 - [ ] Make the YouTube video public.
 - [ ] 10:00 Mastodon post with the 10 s clip (#MacApps #AppleMail #IndieDev #macOS), pin it.
 - [ ] 10:15 Bluesky, X, LinkedIn, same clip, pinned where possible.
-- [ ] 15:00 r/macapps post (copy in launch-kit.md, developer flair, video attached, "macOS 26+" in the first line).
+- [ ] 15:00 r/macapps: entry in the December **App Pile** megathread (not a main-feed post; the account is too new). Labels Problem, Comparison, Pricing; copy in launch-kit.md, rewritten in your words.
 - [ ] Reply to every comment on every post within 15 minutes until evening. Upvote helpful comments in your thread; don't downvote critics, answer them.
 - [ ] 22:00 check the PH post is still scheduled for 00:01 PT tomorrow.
 
@@ -148,7 +149,7 @@ Copy this block into each day below, or just do it alongside.
 
 - [ ] German: apfeltalk.de forum post (check rules), German Apple subreddits if they allow self-promo.
 - [ ] V2EX post for Chinese readers.
-- [ ] Find 5–10 existing "translate email in Apple Mail" threads (r/applehelp, r/expats, r/germany, r/japanlife, Apple Community, Ask Different). Answer the question first, disclose, then mention Mailkin (template in launch-kit.md).
+- [ ] Find 5–10 existing "translate email in Apple Mail" threads (not r/macapps request threads: promoting there needs the 60-day/200-karma account) (r/applehelp, r/expats, r/germany, r/japanlife, Apple Community, Ask Different). Answer the question first, disclose, then mention Mailkin (template in launch-kit.md).
 - [ ] Reply to remaining PH, HN and Reddit comments.
 
 ## Fri 18 Dec — wrap-up
@@ -166,4 +167,5 @@ Copy this block into each day below, or just do it alongside.
 - [ ] **19 Dec – 4 Jan:** no new posts. Daily routine at a lighter pace, answer threads, collect user quotes (with permission).
 - [ ] **Tue 5 Jan:** press and YouTube follow-ups ("apps for your new Mac"), localized pitches that weren't ready, January follow-up email from press-contacts.md.
 - [ ] **Week of 5 Jan:** Indie Hackers retrospective with real numbers.
+- [ ] **From about 2 Feb 2027** (u/skorinko 60+ days, 200+ karma): r/macapps main-feed post, Lifetime flair, Trust: MAS. Earlier if Mailkin finishes top 3 in the December App Pile.
 - [ ] **Next hook:** ship outgoing-mail translation as 1.2 and announce it to everyone who covered or replied.
