@@ -30,7 +30,7 @@ Copy this block into each day below, or just do it alongside.
   - [x] Hacker News (existing account; fill in "about")
   - [x] Mastodon (@skorinko@mastodon.social)
   - [x] Bluesky (@skorinko.bsky.social)
-  - [ ] X
+  - [x] X (@skorinko)
   - [ ] Indie Hackers
   - [ ] AlternativeTo
 - [ ] LinkedIn: add Mailkin as a project/position.
