@@ -31,7 +31,7 @@
   <h2>{{ t.buy.waysTitle }}</h2>
   <ul>
     <li>{{ t.buy.wayWeb | safe }}</li>
-    <li>{{ t.buy.wayStore | safe }} <span class="store-badge"{% if not site.appStoreLive %} hidden{% endif %}><a href="{{ site.appStoreUrl }}" data-track="appstore" data-placement="buy_page"><img src="/assets/mac-app-store-badge.svg" alt="{{ t.cta.appStoreAlt }}" width="156" height="40"></a></span></li>
+    <li>{{ t.buy.wayStore | safe }}</li>
   </ul>
   <p class="small">{{ t.buy.smallKeys }}</p>
   <p class="small">{{ t.buy.smallTerms | safe }}</p>
