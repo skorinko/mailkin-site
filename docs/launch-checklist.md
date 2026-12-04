@@ -63,7 +63,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] Rich Results test on the home page and FAQ.
 - [ ] Add the video to the press page and home page (ask Claude).
 - [ ] Write the technical post yourself, by hand, using `docs/drafts/building-a-mailkit-translator.md` only as a fact sheet (it will be linked from HN, where AI-written text gets called out). Add your languages and the Feedback Assistant number.
-- [ ] App Store Connect: upload 1.1.3 to the App Store, then submit the **App Launch** Featuring Nomination for 5 Jan 2027 (text in featuring-nomination.md).
+- [ ] App Store Connect: check the App Store has 1.1.2 live (1.1.3 only changed the website build), then submit the **App Launch** Featuring Nomination for 5 Jan 2027 (text in featuring-nomination.md).
 - [ ] Daily routine.
 
 ## Tue 8 Dec — Product Hunt draft and first directories
