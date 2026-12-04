@@ -28,8 +28,8 @@ Copy this block into each day below, or just do it alongside.
 - Create accounts, all with the same handle and photo. Bio: canonical one-liner + "developer of Mailkin".
   - [x] Reddit
   - [x] Hacker News (existing account; fill in "about")
-  - [x] Mastodon (mastodon.social)
-  - [ ] Bluesky
+  - [x] Mastodon (@skorinko@mastodon.social)
+  - [x] Bluesky (@skorinko.bsky.social)
   - [ ] X
   - [ ] Indie Hackers
   - [ ] AlternativeTo
