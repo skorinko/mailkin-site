@@ -72,6 +72,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] From the pre-launch dashboard, start a Forums thread saying what's coming on 15 Dec, and grab the launch link and badge.
 - [ ] AlternativeTo listing (alternative to Mate Translate, DeepL, Google Translate, Mailbutler, Microsoft Translator).
 - [ ] MacUpdate and Softpedia Mac submissions.
+- [ ] MacPip (macpip.com/submit, Mac-only directory, free followed link): list Mailkin, and Multitool too. Use the web form, not their MCP. Optional: a free MacPip launch day on Thu 17 Dec (needs their badge on the site; press page only).
 - [ ] Indie Hackers product page.
 - [ ] Ask native speakers to read the pitches you'll send (DE at least; FR/JA/ZH/IT/ES/PT if you can).
 - [ ] Daily routine.
