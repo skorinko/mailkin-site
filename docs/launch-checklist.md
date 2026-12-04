@@ -36,7 +36,8 @@ Copy this block into each day below, or just do it alongside.
 - [x] LinkedIn: add Mailkin as a project/position.
 - [x] r/macapps rules read: until u/skorinko is 60 days old with 200+ karma (about 2 Feb 2027), Mailkin goes only in the monthly App Pile megathread. Details in launch-kit.md › Reddit.
 - [x] r/MacOS rules read: promotion only on Saturdays (UTC), Mac App Store apps only. Post planned for Sat 19 Dec.
-- [ ] Read and save the current self-promotion rules: r/apple (self-promo thread only), Product Hunt launch guidelines, Show HN guidelines. Note any minimum karma you need by 14 Dec.
+- [x] Product Hunt launch guide read: rules and limits are in launch-kit.md › Product Hunt.
+- [ ] Read and save the current self-promotion rules: r/apple (self-promo thread only), Show HN guidelines. Note any minimum karma you need by 14 Dec.
 - [ ] Daily routine.
 
 ## Sat 5 Dec — demo video
@@ -65,7 +66,8 @@ Copy this block into each day below, or just do it alongside.
 
 ## Tue 8 Dec — Product Hunt draft and first directories
 
-- [ ] Create the Product Hunt post as a draft and **schedule it for Tue 15 Dec, 00:01 PT**. Fill tagline, description, topics, gallery, video, first comment. Link: `utm_source=producthunt`.
+- [ ] Create the Product Hunt post as a draft and **schedule it for Tue 15 Dec, 00:01 PT**. Fill tagline, description, 3 launch tags, pricing "Free options", logo, gallery (3+ images), video, first comment. Link: `utm_source=producthunt`. Optional: a Paddle promo code for Product Hunt.
+- [ ] From the pre-launch dashboard, start a Forums thread saying what's coming on 15 Dec, and grab the launch link and badge.
 - [ ] AlternativeTo listing (alternative to Mate Translate, DeepL, Google Translate, Mailbutler, Microsoft Translator).
 - [ ] MacUpdate and Softpedia Mac submissions.
 - [ ] Indie Hackers product page.
@@ -127,7 +129,8 @@ Copy this block into each day below, or just do it alongside.
 
 ## Tue 15 Dec — Product Hunt day (live 09:01 CET)
 
-- [ ] 09:01 Check the post is live. Post your maker comment immediately if it isn't already there.
+- [ ] 09:01 Check the post is live and your maker comment is pinned at the top.
+- [ ] 09:05 Ask Claude to add the Product Hunt badge to mailkin.app for the day.
 - [ ] 09:15 Share the PH page on Mastodon, Bluesky, X, LinkedIn: "Mailkin is live on Product Hunt today, I'd love your feedback." No "please upvote".
 - [ ] 09:15 Email or DM people who already know Mailkin (testers, anyone who replied) with the same wording. One message each.
 - [ ] All day: answer every PH comment within 10 minutes, with something specific. Upvote good questions in your thread.

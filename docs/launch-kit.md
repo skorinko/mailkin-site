@@ -81,10 +81,14 @@ Kept in [saved-replies.md](saved-replies.md): the macOS 26 requirement, turning 
 
 - **Name:** Mailkin
 - **Tagline:** Read every email in your language, right in Apple Mail
-- **Topics:** Mac, Email, Productivity, Privacy
-- **Description (≤260 chars):**
+- **Launch tags (max 3):** Mac, Email, Productivity
+- **Pricing:** Free options (Product Hunt's term for paid with a free trial or free version)
+- **Promo code (optional):** e.g. "20% off for Product Hunt" (offer text ≤25 chars, code ≤15 chars) as a Paddle discount with an end date. Only works for the direct version.
+- **Logo:** 240×240, PNG, ≤2 MB. **Gallery:** 1270×760, at least 3 images plus the video.
+- **Description (≤500 chars; this one is ~260):**
   > Apple Mail can't translate a whole email. Mailkin can: emails in 25 languages open already translated, in place, with their layout. It runs on your Mac with Apple's on-device translation, so nothing is sent anywhere. 30 emails free, then pay once.
 - **Gallery:** demo video first, then translated email, options popup, languages, setup.
+- **Product Hunt's own rules (launch guide, read 4 Dec 2026):** personal account with a verified email; launches go live 00:01 PT and run until midnight PT; schedule from tomorrow up to 30 days ahead; name ≤40 chars, tagline ≤60, description ≤500. Never ask for upvotes; ask people to try it, comment and give feedback. No vote-tied giveaways, no paid engagement, no mass DMs, no extra accounts. Upvotes from established, active members count much more than from new accounts, so a wave of brand-new signups barely moves the launch. Only post your link in communities where you're already active. The first comment is posted and pinned automatically at launch (≤5,000 chars).
 - **Maker's first comment:**
   > Hi Product Hunt! I'm Dmitry, the developer of Mailkin.
   >
