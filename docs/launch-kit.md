@@ -104,6 +104,14 @@ Kept in [saved-replies.md](saved-replies.md): the macOS 26 requirement, turning 
 
 ## Hacker News (Show HN)
 
+**Show HN rules (showhn.html and the moderators' tips, read 4 Dec 2026):**
+- **Write every word by hand.** The moderators ask that no LLM generates or even edits text posted to HN; the community reacts badly to it. The title and first comment below, and the technical post, are fact sheets only: write your own from scratch.
+- It must be something people can try now, easily, without signups. Mailkin fits (DMG, no account, 30 free emails); say up front that it needs macOS 26.
+- Include the backstory (why you built it) and what's different. Factual, direct, no marketing language. Personal stories and technical details go down well.
+- No booster comments or upvotes from friends or users. Don't ask anyone to upvote or comment.
+- Put your email in your HN profile so moderators can contact you or send a repost invite. A username can be changed by emailing hn@ycombinator.com.
+- A new version only qualifies as a new Show HN if it's a major overhaul, at most once or twice a year.
+
 - **Title:** Show HN: Mailkin – on-device translation for Apple Mail (MailKit extension)
 - **URL:** https://mailkin.app/
 - **First comment:**

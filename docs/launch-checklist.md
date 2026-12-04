@@ -27,7 +27,7 @@ Copy this block into each day below, or just do it alongside.
 - [x] Product Hunt: update your existing Veteran profile (real name, photo, headline "Developer of Mailkin", about, links to mailkin.app and your socials). Follow the Mac and Productivity topics.
 - Create accounts, all with the same handle and photo. Bio: canonical one-liner + "developer of Mailkin".
   - [x] Reddit (u/skorinko; stop using u/Adept_Ad4793)
-  - [x] Hacker News (existing account; fill in "about")
+  - [x] Hacker News (existing account; fill in "about" and add your email)
   - [x] Mastodon (@skorinko@mastodon.social)
   - [x] Bluesky (@skorinko.bsky.social)
   - [x] X (@skorinko)
@@ -37,7 +37,8 @@ Copy this block into each day below, or just do it alongside.
 - [x] r/macapps rules read: until u/skorinko is 60 days old with 200+ karma (about 2 Feb 2027), Mailkin goes only in the monthly App Pile megathread. Details in launch-kit.md › Reddit.
 - [x] r/MacOS rules read: promotion only on Saturdays (UTC), Mac App Store apps only. Post planned for Sat 19 Dec.
 - [x] Product Hunt launch guide read: rules and limits are in launch-kit.md › Product Hunt.
-- [ ] Read and save the current self-promotion rules: r/apple (self-promo thread only), Show HN guidelines. Note any minimum karma you need by 14 Dec.
+- [x] Show HN guidelines read: write the post and comment entirely by hand (no AI, not even editing); see launch-kit.md › Hacker News.
+- [ ] Read and save the current self-promotion rules: r/apple (self-promo thread only). Note any minimum karma you need by 14 Dec.
 - [ ] Daily routine.
 
 ## Sat 5 Dec — demo video
@@ -61,7 +62,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] Cloudflare: check AI-bot settings (content-strategy.md section 4).
 - [ ] Rich Results test on the home page and FAQ.
 - [ ] Add the video to the press page and home page (ask Claude).
-- [ ] Rewrite the technical post (`docs/drafts/building-a-mailkit-translator.md`) in your voice: fill in your languages and the Feedback Assistant number.
+- [ ] Write the technical post yourself, by hand, using `docs/drafts/building-a-mailkit-translator.md` only as a fact sheet (it will be linked from HN, where AI-written text gets called out). Add your languages and the Feedback Assistant number.
 - [ ] Daily routine.
 
 ## Tue 8 Dec — Product Hunt draft and first directories
@@ -142,8 +143,8 @@ Copy this block into each day below, or just do it alongside.
 ## Wed 16 Dec — Show HN
 
 - [ ] Morning: answer any PH comments from overnight.
-- [ ] 14:30 Submit Show HN with the clean URL `https://mailkin.app/` and the title from launch-kit.md.
-- [ ] 14:31 Post the first comment right away, with the link to the technical post.
+- [ ] 14:30 Submit Show HN with the clean URL `https://mailkin.app/` and your own title starting with "Show HN:" (written by hand).
+- [ ] 14:31 Post your hand-written first comment right away (backstory, what's different, macOS 26 requirement), with the link to the technical post.
 - [ ] Don't share the HN link asking for votes anywhere. A plain "I posted on HN" is fine later, without a link.
 - [ ] Stay on the thread 5–6 hours. Answer every comment calmly, concede valid points, no arguing about macOS 26 or pricing beyond the saved replies.
 - [ ] If it gets no traction by evening: don't repost. You can email hn@ycombinator.com once to ask about the second-chance pool.
