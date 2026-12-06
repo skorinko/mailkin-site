@@ -45,7 +45,7 @@ Copy this block into each day below, or just do it alongside.
 
 - [x] Prepare 3–4 realistic demo emails (German, Japanese, Spanish newsletter with images) in a clean Mail account; no real personal data on screen.
 - [x] Record the 60-second video at 1440×900 or larger, per the script in launch-kit.md. Captions, no narration needed. (Made at 2560×1440, 44 s; setup shows only the on switch.)
-- [ ] Daily routine.
+- [x] Daily routine.
 
 ## Sun 6 Dec — edit and images
 
