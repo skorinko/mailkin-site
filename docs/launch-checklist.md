@@ -50,7 +50,7 @@ Copy this block into each day below, or just do it alongside.
 ## Sun 6 Dec — edit and images
 
 - [x] Export: 60 s 16:9 for YouTube, 30 s cut for social, 10 s clip (MP4 + GIF) of an email opening already translated. (Full 44 s, short 20 s, loop 11.5 s, in `~/Mailkin/launch-assets/video/v3/`.)
-- [ ] Upload the 60 s video to YouTube (unlisted until 14 Dec), description with the `utm_source=youtube` link.
+- [x] Upload the 60 s video to YouTube (unlisted until 14 Dec), description with the `utm_source=youtube` link. (https://youtu.be/wtt0iVin7iQ, unlisted. The description link stays plain text until the channel's one-time verification in YouTube Studio.)
 - [x] Product Hunt gallery: 4–5 images at 1270×760 (video first, then translated email, options, languages, setup) and a 240×240 thumbnail. (In `~/Mailkin/launch-assets/product-hunt/`, plus a fifth: private.)
 - [ ] Write your maker story: 1–2 real sentences on which emails you kept pasting into a translator. Put it into the PH first comment in launch-kit.md.
 - [ ] Daily routine.

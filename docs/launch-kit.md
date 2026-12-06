@@ -10,7 +10,7 @@ together.
 - [x] **People can pay.** Paddle live checkout at `/buy/` and the Mac App Store version are both live.
 - [ ] Search Console and Bing Webmaster Tools set up, sitemap submitted.
 - [ ] App Store provider ID added to `site.appStoreUrl` (`pt=`), so App Store clicks carry a campaign token.
-- [ ] 60-second demo video uploaded (see below), so every listing can link it. Also a 30-second cut and a 10-second clip of an email opening translated.
+- [x] Demo video uploaded, unlisted until 14 Dec: https://youtu.be/wtt0iVin7iQ (44 s). So every listing can link it. Also a 30-second cut and a 10-second clip of an email opening translated.
 - [x] Press kit with all screenshots, icon sizes and a ZIP: https://mailkin.app/press/ (`assets/press/`).
 - [x] Product Hunt gallery images at 1270×760 and a 240×240 thumbnail (`~/Mailkin/launch-assets/product-hunt/`).
 - [ ] Maker story written into the Product Hunt first comment (the bracketed part below).
