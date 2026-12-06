@@ -3,6 +3,25 @@
     <channel>
         <title>Mailkin</title>
         <item>
+            <title>1.1.4</title>
+            <pubDate>Sun, 06 Dec 2026 13:56:01 +0100</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>If Mail is open when you install an update, Mailkin now reminds you to restart Mail afterwards. Mail stops using an extension that's updated while it runs.</li>
+  <li>The "Restart Mail to keep translating" card now appears reliably after an update.</li>
+</ul>
+]]></description>
+            <enclosure url="https://downloads.mailkin.app/Mailkin-1.1.4-17.dmg" length="8812793" type="application/octet-stream" sparkle:edSignature="DtD9pkkGWK83lHJR4Cj4P957+/EUBVFGD8tIcfOzUKxAk8A22169XNf7hykpx9ujfBsepobEUWKuuhrM8GiBCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://downloads.mailkin.app/Mailkin17-16.delta" sparkle:deltaFrom="16" length="148790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YcBkhaqrF5uj/FqbZ3ZjhW7ud4J1ANdhhpZ8/mC9dFFQfl329wspiiv6hJ+QREmEkXZAz6KMTCkBHpfMbuZYBg=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin17-15.delta" sparkle:deltaFrom="15" length="189718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="u1O4NhVuMRLLuAX6njf8RKW9kyL/ioymqyZPTOshAcydZP0DYfrXI5r7G3ZQR7dHZ8V76x7HapG3MAXXzTL5DA=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin17-12.delta" sparkle:deltaFrom="12" length="628534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rIdhF6W9ZIqJUbVtcSBgWjBVFZh8rfOXfl5c3LlkAf4CIemMqUtOM3X4gCCjOSo9RyFcD0DODgYWtxXBlfNEAA=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin17-5.delta" sparkle:deltaFrom="5" length="838842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hxmBSAAu8XIpUqvb43ptFIub50KuEUffrkjScKBFAWj6j9Dw29GcEmtxQiqSPQqowrOwEdp8JKv8xwLg7ncQCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Fri, 04 Dec 2026 13:00:11 +0100</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -39,25 +58,6 @@
             <sparkle:deltas>
                 <enclosure url="https://downloads.mailkin.app/Mailkin15-12.delta" sparkle:deltaFrom="12" length="600902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pvuhOfMRE9hvFjGgK9EJHkDI1efiF9utyFCAX/Ku0+q+haMnU/J+Yc97QaEk8yh+GNjAV5mmHLAnl+RMll4wAg=="/>
                 <enclosure url="https://downloads.mailkin.app/Mailkin15-5.delta" sparkle:deltaFrom="5" length="822482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yzqb24ra4hOKmYBOJ7kIzLy+sZxzJUmPW1pIP2kZhyv/eLsizUlBjLZ/8OEBklm+cL5gbZwuA1utdw76EAAjDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.8</title>
-            <pubDate>Thu, 19 Nov 2026 16:28:35 +0100</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<ul>
-  <li>Choose per language whether Mailkin translates automatically, only when you ask, or never.</li>
-  <li>The Options popup now fits on one page and saves as soon as you click.</li>
-  <li>Settings has a Feedback section, with a quick way to send us a note.</li>
-  <li>Signed emails are left untouched, and quoted replies are detected more precisely.</li>
-  <li>New in Settings › Privacy: share anonymous usage statistics (the app version and a random ID, at most once a day). You can turn it off there.</li>
-</ul>
-]]></description>
-            <enclosure url="https://downloads.mailkin.app/Mailkin-1.0.8-12.dmg" length="8531145" type="application/octet-stream" sparkle:edSignature="xqkQZIfvyHa1F+OA5lADv1GcaKuV0WUjUpO+57I+NUCVrkB+BJdEO6eURF6w+bpDtDUrSCCpNR958qYrPZoeBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://downloads.mailkin.app/Mailkin12-5.delta" sparkle:deltaFrom="5" length="555498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fh7gvaNpKRCGH9Qw7mzMKhx/fLz+fh/KTdhMZ+xm60FsC5bFeR7Gai+Lxqa93IAUR49T2WFCUFDhKd615m2NAA=="/>
             </sparkle:deltas>
         </item>
     </channel>
