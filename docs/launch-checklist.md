@@ -57,8 +57,8 @@ Copy this block into each day below, or just do it alongside.
 
 ## Mon 7 Dec — site and SEO housekeeping
 
-- [ ] Google Search Console: domain property for mailkin.app, submit `sitemap.xml`.
-- [ ] Bing Webmaster Tools: import from Search Console.
+- [x] Google Search Console: domain property for mailkin.app, submit `sitemap.xml`.
+- [x] Bing Webmaster Tools: import from Search Console.
 - [ ] Cloudflare: check AI-bot settings (content-strategy.md section 4).
 - [ ] Rich Results test on the home page and FAQ.
 - [ ] Add the video to the press page and home page (ask Claude).
