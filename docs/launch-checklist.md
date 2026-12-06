@@ -53,7 +53,7 @@ Copy this block into each day below, or just do it alongside.
 - [x] Upload the 60 s video to YouTube (unlisted until 14 Dec), description with the `utm_source=youtube` link. (https://youtu.be/wtt0iVin7iQ, unlisted. The description link stays plain text until the channel's one-time verification in YouTube Studio.)
 - [x] Product Hunt gallery: 4–5 images at 1270×760 (video first, then translated email, options, languages, setup) and a 240×240 thumbnail. (In `~/Mailkin/launch-assets/product-hunt/`, plus a fifth: private.)
 - [ ] Write your maker story: 1–2 real sentences on which emails you kept pasting into a translator. Put it into the PH first comment in launch-kit.md.
-- [ ] Daily routine.
+- [x] Daily routine.
 
 ## Mon 7 Dec — site and SEO housekeeping
 
@@ -64,7 +64,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] Add the video to the press page and home page (ask Claude).
 - [ ] Write the technical post yourself, by hand, using `docs/drafts/building-a-mailkit-translator.md` only as a fact sheet (it will be linked from HN, where AI-written text gets called out). Add your languages and the Feedback Assistant number.
 - [ ] App Store Connect: check the App Store has 1.1.2 live (1.1.3 only changed the website build), then submit the **App Launch** Featuring Nomination for 5 Jan 2027 (text in featuring-nomination.md).
-- [ ] Daily routine.
+- [x] Daily routine.
 
 ## Tue 8 Dec — Product Hunt draft and first directories
 
