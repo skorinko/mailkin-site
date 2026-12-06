@@ -12,7 +12,7 @@ together.
 - [ ] App Store provider ID added to `site.appStoreUrl` (`pt=`), so App Store clicks carry a campaign token.
 - [ ] 60-second demo video uploaded (see below), so every listing can link it. Also a 30-second cut and a 10-second clip of an email opening translated.
 - [x] Press kit with all screenshots, icon sizes and a ZIP: https://mailkin.app/press/ (`assets/press/`).
-- [ ] Product Hunt gallery images at 1270×760 and a 240×240 thumbnail.
+- [x] Product Hunt gallery images at 1270×760 and a 240×240 thumbnail (`~/Mailkin/launch-assets/product-hunt/`).
 - [ ] Maker story written into the Product Hunt first comment (the bracketed part below).
 - [ ] App Store Featuring Nomination submitted for launch week (App Store Connect › Featuring).
 - [x] Launch week chosen: **14–18 December 2026** (runbook below).

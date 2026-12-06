@@ -43,15 +43,15 @@ Copy this block into each day below, or just do it alongside.
 
 ## Sat 5 Dec — demo video
 
-- [ ] Prepare 3–4 realistic demo emails (German, Japanese, Spanish newsletter with images) in a clean Mail account; no real personal data on screen.
-- [ ] Record the 60-second video at 1440×900 or larger, per the script in launch-kit.md. Captions, no narration needed.
+- [x] Prepare 3–4 realistic demo emails (German, Japanese, Spanish newsletter with images) in a clean Mail account; no real personal data on screen.
+- [x] Record the 60-second video at 1440×900 or larger, per the script in launch-kit.md. Captions, no narration needed. (Made at 2560×1440, 44 s; setup shows only the on switch.)
 - [ ] Daily routine.
 
 ## Sun 6 Dec — edit and images
 
-- [ ] Export: 60 s 16:9 for YouTube, 30 s cut for social, 10 s clip (MP4 + GIF) of an email opening already translated.
+- [x] Export: 60 s 16:9 for YouTube, 30 s cut for social, 10 s clip (MP4 + GIF) of an email opening already translated. (Full 44 s, short 20 s, loop 11.5 s, in `~/Mailkin/launch-assets/video/v3/`.)
 - [ ] Upload the 60 s video to YouTube (unlisted until 14 Dec), description with the `utm_source=youtube` link.
-- [ ] Product Hunt gallery: 4–5 images at 1270×760 (video first, then translated email, options, languages, setup) and a 240×240 thumbnail.
+- [x] Product Hunt gallery: 4–5 images at 1270×760 (video first, then translated email, options, languages, setup) and a 240×240 thumbnail. (In `~/Mailkin/launch-assets/product-hunt/`, plus a fifth: private.)
 - [ ] Write your maker story: 1–2 real sentences on which emails you kept pasting into a translator. Put it into the PH first comment in launch-kit.md.
 - [ ] Daily routine.
 
