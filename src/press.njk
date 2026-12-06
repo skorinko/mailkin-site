@@ -1,10 +1,13 @@
----
-permalink: /press/
-pageKey: press
-title: "Mailkin Press Kit: Facts, Screenshots and Icon"
-description: "Press kit for Mailkin, the Mac app that translates emails in Apple Mail on-device: fact sheet, descriptions, screenshots, app icon and contact."
-schema: ["home"]
-crumbs: [{ name: "Press kit" }]
+---js
+{
+  permalink: "/press/",
+  pageKey: "press",
+  title: "Mailkin Press Kit: Facts, Video, Screenshots and Icon",
+  description: "Press kit for Mailkin, the Mac app that translates emails in Apple Mail on-device: fact sheet, descriptions, demo video, screenshots, app icon and contact.",
+  schema: ["home"],
+  crumbs: [{ name: "Press kit" }],
+  eleventyComputed: { video: (d) => d.site.demoVideo },
+}
 ---
 <article class="doc">
   <h1>Press kit</h1>
@@ -36,6 +39,18 @@ crumbs: [{ name: "Press kit" }]
 
   <h2>Download everything</h2>
   <p><a class="cta" href="/assets/press/mailkin-press-kit.zip" data-track="press_kit_zip">Press kit (ZIP, 2.4 MB)</a>: all screenshots below and the app icon in three sizes.</p>
+
+  <h2>Demo video</h2>
+  <p>A 44-second demo, silent with captions: a German email in Apple Mail turns into English, then Japanese and Spanish emails, then Show Original. On YouTube: <a href="https://youtu.be/{{ video.id }}">youtu.be/{{ video.id }}</a>.</p>
+  {%- set videoPlacement = "press" %}
+  {% include "video.njk" %}
+  <p>Download (MP4, 1920×1080, 60 fps):</p>
+  <ul>
+    <li><a href="/assets/press/mailkin-demo-full-1080p.mp4" data-track="press_video" data-placement="full">Full demo, 44 s (18 MB)</a></li>
+    <li><a href="/assets/press/mailkin-demo-short-1080p.mp4" data-track="press_video" data-placement="short">Short cut, 20 s (7 MB)</a></li>
+    <li><a href="/assets/press/mailkin-demo-loop-1080p.mp4" data-track="press_video" data-placement="loop">Loop without captions, 11 s (4 MB)</a> and as a <a href="/assets/press/mailkin-demo-loop.gif" data-track="press_video" data-placement="gif">GIF (720 px, 3 MB)</a></li>
+  </ul>
+  <p class="small">The sweep in the video shows each email before and after translation; in Mail, the email simply opens already translated.</p>
 
   <h2>Screenshots</h2>
   <p>Plain screenshots of Mailkin in Mail (PNG, 1400×914):</p>

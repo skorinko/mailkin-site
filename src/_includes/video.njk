@@ -1,0 +1,12 @@
+{#- Click-to-play demo video. Needs `video` (site.demoVideo); optional `videoPlacement` and `videoEager`.
+    Shows a local poster until pressed, then loads youtube-nocookie.com, so visitors who don't press
+    play never contact YouTube (privacy page says so). Plays are tracked as video_clicked. -#}
+<figure class="video">
+  <a class="video-play" href="https://www.youtube.com/watch?v={{ video.id }}" data-video="{{ video.id }}" data-track="video" data-placement="{{ videoPlacement or placement }}">
+    <img src="{{ video.poster }}" alt="Mailkin demo video: a German email in Apple Mail turns into English" width="1280" height="720"{% if not videoEager %} loading="lazy"{% endif %}>
+    <span class="video-button" aria-hidden="true"></span>
+    <span class="visually-hidden">Play the 44-second demo video (loads YouTube)</span>
+  </a>
+  <figcaption>44-second demo. The video loads from YouTube only when you press play.</figcaption>
+</figure>
+<script defer src="/assets/video.js?v=1"></script>

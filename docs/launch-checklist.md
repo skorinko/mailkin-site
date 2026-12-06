@@ -61,7 +61,7 @@ Copy this block into each day below, or just do it alongside.
 - [x] Bing Webmaster Tools: import from Search Console.
 - [x] Cloudflare: check AI-bot settings (content-strategy.md section 4).
 - [x] Rich Results test on the home page and FAQ. (6 Dec: both valid; only the optional aggregateRating warning.)
-- [ ] Add the video to the press page and home page (ask Claude).
+- [x] Add the video to the press page and home page (ask Claude). (Also on /translate-email-apple-mail/; English pages only, click-to-play.)
 - [ ] Write the technical post yourself, by hand, using `docs/drafts/building-a-mailkit-translator.md` only as a fact sheet (it will be linked from HN, where AI-written text gets called out). Add your languages and the Feedback Assistant number.
 - [ ] App Store Connect: check the App Store has 1.1.2 live (1.1.3 only changed the website build), then submit the **App Launch** Featuring Nomination for 5 Jan 2027 (text in featuring-nomination.md).
 - [x] Daily routine.

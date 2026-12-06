@@ -9,6 +9,8 @@
     title: (d) => (d.i18n[d.locale.code] || d.i18n.en).home.title,
     description: (d) => (d.i18n[d.locale.code] || d.i18n.en).home.description,
     faqItems: (d) => (d.i18n[d.locale.code] || d.i18n.en).faq.items.slice(0, 4),
+    // The demo video is in English, so only the English home page shows it (in place of the top screenshot).
+    video: (d) => (d.locale.code === "en" ? d.site.demoVideo : null),
     featuredHere: (d) => d.site.featured.filter((f) => f.code !== d.locale.lang).slice(0, 8),
   },
 }
@@ -24,7 +26,12 @@
   <p class="note">{{ t.cta.note }}</p>
 </section>
 
+{%- if video %}
+{%- set videoPlacement = "home_hero" %}{% set videoEager = true %}
+{% include "video.njk" %}
+{%- else %}
 <figure><img src="/assets/translated.png" alt="{{ t.home.shotTranslatedAlt }}" width="1400" height="914"></figure>
+{%- endif %}
 
 <section class="features">
   {%- for c in t.home.cards %}
