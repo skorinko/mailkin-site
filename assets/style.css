@@ -128,3 +128,11 @@ footer .wrap { flex-direction: column; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .langs { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; }
 .langs a[aria-current] { color: var(--text); font-weight: 600; text-decoration: none; }
+/* Click-to-play demo video: a local poster until pressed, then YouTube (no-cookie) in an iframe. */
+.video .video-play, .video iframe { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; border-radius: 16px; overflow: hidden; box-shadow: 0 18px 40px rgba(115, 46, 20, 0.18); }
+.video .video-play img { width: 100%; height: 100%; object-fit: cover; filter: none; }
+.video-button { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: var(--coral-deep); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28); transition: transform 0.15s ease; }
+.video-button::after { content: ""; position: absolute; left: 34px; top: 26px; border-style: solid; border-width: 16px 0 16px 26px; border-color: transparent transparent transparent #fff; }
+.video-play:hover .video-button, .video-play:focus-visible .video-button { transform: scale(1.08); }
+.video figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); text-align: center; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

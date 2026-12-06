@@ -80,6 +80,15 @@ const site = {
   appStoreLive: true, // the App Store version is live (since 1.0.7). The site shows no App Store badges on purpose: visitors get the DMG.
   supportEmail: "macapps.support@icloud.com",
   author: "Dmitry Skorinko",
+  // The demo video on YouTube, embedded click-to-play on the English /translate-email-apple-mail/ page.
+  demoVideo: {
+    id: "wtt0iVin7iQ",
+    name: "How to translate emails in Apple Mail on Mac (automatically)",
+    description: "Mailkin translates emails in German, Japanese, Spanish and 22 more languages right inside Apple Mail on the Mac, on-device, keeping layout, tables and links. Show Original brings the original back.",
+    poster: "/assets/demo-video-poster.jpg",
+    uploadDate: "2026-12-06",
+    duration: "PT44S",
+  },
   languages,
   locales,
   featured,

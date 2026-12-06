@@ -8,7 +8,7 @@ const strip = (html) => String(html).replace(/<[^>]+>/g, "").replace(/\s+/g, " "
 // Structured data for a page, as one JSON-LD @graph. `schema` lists the extra parts a page wants:
 // "app" (SoftwareApplication with offers), "home" (WebSite + Organization), "article".
 // FAQPage comes from `faq` ([question, answer] pairs), BreadcrumbList from `crumbs`.
-function jsonld({ locale, t, title, description, url, schema = [], faq, crumbs, updated }) {
+function jsonld({ locale, t, title, description, url, schema = [], faq, crumbs, updated, video }) {
   const abs = (u) => (u.startsWith("http") ? u : site.url + u);
   const lang = locale.hreflang;
   const org = { "@type": "Organization", "@id": `${site.url}/#org`, name: "Mailkin", url: `${site.url}/`, logo: `${site.url}/assets/icon.png`, email: site.supportEmail, founder: { "@type": "Person", name: site.author } };
@@ -51,6 +51,22 @@ function jsonld({ locale, t, title, description, url, schema = [], faq, crumbs, 
   };
   if (faq && schema.includes("faq")) {
     pageNode.mainEntity = faq.map(([q, a]) => ({ "@type": "Question", name: strip(q), acceptedAnswer: { "@type": "Answer", text: strip(a) } }));
+  }
+  if (video) {
+    pageNode.video = { "@id": `${abs(url)}#video` };
+    graph.push({
+      "@type": "VideoObject",
+      "@id": `${abs(url)}#video`,
+      name: video.name,
+      description: video.description,
+      thumbnailUrl: [abs(video.poster), `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`],
+      uploadDate: video.uploadDate,
+      duration: video.duration,
+      embedUrl: `https://www.youtube-nocookie.com/embed/${video.id}`,
+      url: `https://www.youtube.com/watch?v=${video.id}`,
+      inLanguage: "en",
+      publisher: { "@id": `${site.url}/#org` },
+    });
   }
   graph.push(pageNode);
   graph.push({ "@type": "WebSite", "@id": `${site.url}/#website`, url: `${site.url}/`, name: "Mailkin", publisher: { "@id": `${site.url}/#org` }, inLanguage: site.locales.map((l) => l.hreflang) });

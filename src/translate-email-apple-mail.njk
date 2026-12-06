@@ -4,13 +4,15 @@
   pageKey: "hub-translate",
   schema: ["app", "faq"],
   placement: "hub",
-  updated: "2026-11-20",
+  updated: "2026-12-06",
   eleventyComputed: {
     permalink: (d) => `${d.locale.prefix}/translate-email-apple-mail/`,
     title: (d) => (d.i18n[d.locale.code] || d.i18n.en).hub.title,
     description: (d) => (d.i18n[d.locale.code] || d.i18n.en).hub.description,
     faqItems: (d) => (d.i18n[d.locale.code] || d.i18n.en).hub.faq,
     crumbs: (d) => [{ name: (d.i18n[d.locale.code] || d.i18n.en).nav.translate }],
+    // The demo video is in English, so only the English page shows it.
+    video: (d) => (d.locale.code === "en" ? d.site.demoVideo : null),
     featuredHere: (d) => d.site.featured.filter((f) => f.code !== d.locale.lang).slice(0, 8),
   },
 }
@@ -36,6 +38,30 @@
 
   <h2>{{ t.hub.lookTitle }}</h2>
   <p>{{ t.hub.lookText | safe }}</p>
+  {%- if video %}
+  <figure class="video">
+    <a class="video-play" href="https://www.youtube.com/watch?v={{ video.id }}" data-video="{{ video.id }}" data-track="video" data-placement="hub_look">
+      <img src="{{ video.poster }}" alt="Mailkin demo video: a German email in Apple Mail turns into English" width="1280" height="720" loading="lazy">
+      <span class="video-button" aria-hidden="true"></span>
+      <span class="visually-hidden">Play the 44-second demo video (loads YouTube)</span>
+    </a>
+    <figcaption>44-second demo. The video loads from YouTube only when you press play.</figcaption>
+  </figure>
+  <script>
+    document.querySelectorAll("a[data-video]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/" + a.dataset.video + "?autoplay=1&rel=0";
+        f.title = "Mailkin demo video";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.allowFullscreen = true;
+        f.width = 1280; f.height = 720;
+        a.replaceWith(f);
+      });
+    });
+  </script>
+  {%- endif %}
   <figure><img src="/assets/translated.png" alt="{{ t.home.shotTranslatedAlt }}" width="1400" height="914" loading="lazy"></figure>
 
   <h2>{{ t.hub.privateTitle }}</h2>
