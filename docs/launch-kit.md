@@ -208,7 +208,25 @@ Send one at a time, personalized, to the writer who covers Mac apps or Mail. Att
 ## Demo video (60 seconds)
 
 - **YouTube title:** How to translate emails in Apple Mail on Mac (automatically)
-- **Description:** first two lines = the medium description + `https://mailkin.app/?utm_source=youtube`; then chapters.
+- **Description** (for the 44 s full cut, `launch-assets/video/v3/mailkin-demo-full-1440p.mp4`; YouTube needs at least 3 chapters, each 10 s or longer, the first at 0:00):
+
+  ```text
+  Mailkin adds automatic translation to Apple Mail on the Mac. Open an email in German, Japanese, Spanish or any of 25 languages and it appears in your language, in place, with its layout intact.
+  Try it free: https://mailkin.app/?utm_source=youtube&utm_campaign=launch-dec26
+
+  Translation runs on your Mac with Apple's built-in engine, so your emails never leave it. A banner shows the original language, and Show Original brings it back. You can always or never translate specific senders.
+
+  No account, no subscription: 30 emails free, then a one-time purchase. For Apple Mail on macOS 26.
+
+  Chapters
+  0:00 Apple Mail can't translate a whole email
+  0:12 Emails open in your language: German, Japanese, Spanish
+  0:29 See the original any time
+
+  In the video, a sweep shows each email before and after translation. In Mail, the email simply opens already translated.
+
+  #AppleMail #Mac #Translation
+  ```
 - **Script:**
   1. *(0–5 s)* A German email open in Mail, untranslated. "Apple Mail can't translate this email."
   2. *(5–20 s)* Mailkin setup: choose English, pick German, tick Mailkin in Mail › Settings › Extensions.
