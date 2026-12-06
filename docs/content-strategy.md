@@ -115,7 +115,7 @@ Done on the `seo-foundation` branch:
 
 Your steps:
 - [ ] **GitHub:** repo Settings › Pages › Source = "GitHub Actions". Do this *before* merging, because the old root HTML files are gone.
-- [ ] **Cloudflare (mailkin.app zone):**
+- [x] **Cloudflare (mailkin.app zone):** checked 6 Dec 2026: Block AI bots off, managed robots.txt off.
   - Check that Security › Bots › "Block AI bots" / AI Crawl Control does **not** block the crawlers allowed in robots.txt.
   - Check that the managed robots.txt option is off, so it doesn't prepend its own rules.
   - Use AI Crawl Control analytics to see which AI bots visit, since GitHub Pages has no logs.

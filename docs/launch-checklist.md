@@ -59,7 +59,7 @@ Copy this block into each day below, or just do it alongside.
 
 - [x] Google Search Console: domain property for mailkin.app, submit `sitemap.xml`.
 - [x] Bing Webmaster Tools: import from Search Console.
-- [ ] Cloudflare: check AI-bot settings (content-strategy.md section 4).
+- [x] Cloudflare: check AI-bot settings (content-strategy.md section 4).
 - [ ] Rich Results test on the home page and FAQ.
 - [ ] Add the video to the press page and home page (ask Claude).
 - [ ] Write the technical post yourself, by hand, using `docs/drafts/building-a-mailkit-translator.md` only as a fact sheet (it will be linked from HN, where AI-written text gets called out). Add your languages and the Feedback Assistant number.
