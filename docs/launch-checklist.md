@@ -70,7 +70,7 @@ Copy this block into each day below, or just do it alongside.
 
 - [ ] Create the Product Hunt post as a draft and **schedule it for Tue 15 Dec, 00:01 PT**. Fill tagline, description, 3 launch tags, pricing "Free options", logo, gallery (3+ images), video, first comment. Link: `utm_source=producthunt`.
 - [ ] From the pre-launch dashboard, start a Forums thread saying what's coming on 15 Dec, and grab the launch link and badge.
-- [ ] AlternativeTo listing (alternative to Mate Translate, DeepL, Google Translate, Mailbutler, Microsoft Translator).
+- [x] AlternativeTo listing (alternative to Mate Translate, DeepL, Google Translate, Mailbutler, Microsoft Translator). Submitted 7 Dec; once approved, add it as an alternative on those apps' pages.
 - [ ] MacUpdate and Softpedia Mac submissions.
 - [ ] MacPip (macpip.com/submit, Mac-only directory, free followed link): list Mailkin, and Multitool too. Use the web form, not their MCP. Optional: a free MacPip launch day on Thu 17 Dec (needs their badge on the site; press page only).
 - [ ] Indie Hackers product page.
