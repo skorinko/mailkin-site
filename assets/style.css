@@ -136,3 +136,7 @@ footer .wrap { flex-direction: column; }
 .video-play:hover .video-button, .video-play:focus-visible .video-button { transform: scale(1.08); }
 .video figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); text-align: center; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* Directory badges (MacPip): small, centred, below the FAQ on the home page. */
+.badges { text-align: center; margin: 28px 0 8px; }
+.badges img { height: 58px; width: auto; display: inline-block; }
+.doc .badges { text-align: left; }
