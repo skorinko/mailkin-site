@@ -74,6 +74,8 @@ Copy this block into each day below, or just do it alongside.
 - [x] MacUpdate and Softpedia Mac submissions. (Submitted 7 Dec.)
 - [x] MacPip (macpip.com/submit, Mac-only directory, free followed link): Mailkin listed 7 Dec; free launch day on Sat 9 Jan 2027. The badge is on the English home page and the press page; it must stay up (MacPip checks daily).
 - [ ] MacPip: list Multitool too (web form, not their MCP).
+- [x] Dock Gallery (dock.gallery): Mailkin listed 7 Dec. The badge is next to the MacPip one on the English home page and the press page.
+- [x] Mac & These: submitted 7 Dec.
 - [x] Indie Hackers product page: https://www.indiehackers.com/product/mailkin (7 Dec).
 - [ ] Ask native speakers to read the pitches you'll send (DE at least; FR/JA/ZH/IT/ES/PT if you can).
 - [ ] Daily routine.
