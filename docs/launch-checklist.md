@@ -72,7 +72,8 @@ Copy this block into each day below, or just do it alongside.
 - [ ] From the pre-launch dashboard, start a Forums thread saying what's coming on 15 Dec, and grab the launch link and badge.
 - [x] AlternativeTo listing (alternative to Mate Translate, DeepL, Google Translate, Mailbutler, Microsoft Translator). Submitted 7 Dec; once approved, add it as an alternative on those apps' pages.
 - [x] MacUpdate and Softpedia Mac submissions. (Submitted 7 Dec.)
-- [ ] MacPip (macpip.com/submit, Mac-only directory, free followed link): list Mailkin, and Multitool too. Use the web form, not their MCP. Optional: a free MacPip launch day on Thu 17 Dec (needs their badge on the site; press page only).
+- [x] MacPip (macpip.com/submit, Mac-only directory, free followed link): Mailkin listed 7 Dec; free launch day on Sat 9 Jan 2027. The badge is on the English home page and the press page; it must stay up (MacPip checks daily).
+- [ ] MacPip: list Multitool too (web form, not their MCP).
 - [ ] Indie Hackers product page.
 - [ ] Ask native speakers to read the pitches you'll send (DE at least; FR/JA/ZH/IT/ES/PT if you can).
 - [ ] Daily routine.
@@ -180,6 +181,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] **Tue 5 Jan:** press and YouTube follow-ups ("apps for your new Mac"), localized pitches that weren't ready, January follow-up email from press-contacts.md.
 - [ ] **Week of 5 Jan:** Indie Hackers retrospective with real numbers.
 - [ ] **Until 10 Jan:** at least 2–3 genuine comments a week in r/apple, none about Mailkin (needed: 5+ in the past month, spread out).
+- [ ] **Sat 9 Jan 2027:** MacPip launch day. Check the listing in the morning, answer comments there, share the MacPip page on Mastodon, Bluesky and X. Never ask for votes.
 - [ ] **Sun 10 Jan 2027:** r/apple self-post about Mailkin (Sundays only; real description, not a bare link; see launch-kit.md › Reddit).
 - [ ] **From about 2 Feb 2027** (u/skorinko 60+ days, 200+ karma): r/macapps main-feed post, Lifetime flair, Trust: MAS. Earlier if Mailkin finishes top 3 in the December App Pile.
 - [ ] **When 1.2 has a release date** (2+ weeks ahead): submit the App Enhancements Featuring Nomination (featuring-nomination.md).
