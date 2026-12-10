@@ -100,7 +100,9 @@ Copy this block into each day below, or just do it alongside.
 
 ## Fri 11 Dec — remaining listings
 
-- [ ] SaaSHub, Slant, Indie Apps Catalog.
+- [x] SaaSHub: submitted 10 Dec.
+- [ ] SaaSHub: after the approval email, verify the product so it shows on competitors' pages.
+- [ ] Slant, Indie Apps Catalog.
 - [ ] awesome-mac pull request.
 - [ ] Uneed and Peerlist Launchpad: schedule for launch week.
 - [ ] Reply to any press that answered; send keys.
