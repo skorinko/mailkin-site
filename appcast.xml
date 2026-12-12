@@ -3,6 +3,26 @@
     <channel>
         <title>Mailkin</title>
         <item>
+            <title>1.1.6</title>
+            <pubDate>Sat, 12 Dec 2026 16:43:30 +0100</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>Languages you downloaded with an earlier version of Mailkin, or in System Settings, now count as ready right away, without downloading them again.</li>
+  <li>Mailkin waits longer before saying a language download is taking longer than usual, since some downloads on macOS 27.2 take several minutes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://downloads.mailkin.app/Mailkin-1.1.6-20.dmg" length="8883733" type="application/octet-stream" sparkle:edSignature="o0VUIUZyfihJTl7QlFgWWCJI4VVNKc2KwfTbCg9Ue03d3gz9RJPdnWYF8kGwMrJPjSSmwzSoaYmCU4R72XI1Bw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://downloads.mailkin.app/Mailkin20-19.delta" sparkle:deltaFrom="19" length="284154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v39O8mVqHaM+h7WOnDKYOmYxZGKX44PlNBqBkHmx1kGOHRNVs/ivSJApOTsBRwzjC4X5cPpVYBeNbd5/0hh/Ag=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin20-18.delta" sparkle:deltaFrom="18" length="292154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TNAR/eqXjuHJZB+kPbbrQCN+hemOPGvWeqq3JRHC4/i6YJA8RSkmWF1ZJnUEXkxr3vMN0hi1DKrOqKMc02PKDA=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin20-17.delta" sparkle:deltaFrom="17" length="388042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="llHUrwJXI3jByPvr16Lu/BBDTKAk4pLtToBRDvnpvwqUAxSuNIDaiE49BZO5oEgTqj7YXCPbCPUyh2u2GhEFCA=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin20-16.delta" sparkle:deltaFrom="16" length="401810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b1HJ2+53YG1bi1qQZHdYNjZ6UcsAwCWjoPHyJoKiQtBFbs0qpGtqwdrKH4RZ+wRoNMEVgdC8BDZcJbtWTjEzCA=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin20-15.delta" sparkle:deltaFrom="15" length="423414" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CLSu0jwL4/OTKzXhD3SZmgdHrS9byOmF21vR/ZmoXQ+c0GYfGTVIc3XpJzULw0M4kBoDYlfTqcdUpCoKYpDvCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.5</title>
             <pubDate>Fri, 11 Dec 2026 20:21:32 +0100</pubDate>
             <sparkle:version>19</sparkle:version>
@@ -42,25 +62,6 @@
                 <enclosure url="https://downloads.mailkin.app/Mailkin18-15.delta" sparkle:deltaFrom="15" length="393594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Khx8civHDyUY7U9xBxqMjgVZzigERdDD46ohS5calqTQwb/MVGpr4mhI9g2jPUpj0zcB7fspP7wNvhBYcOOmBQ=="/>
                 <enclosure url="https://downloads.mailkin.app/Mailkin18-12.delta" sparkle:deltaFrom="12" length="674894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dKG6x1Ji3WAbaUXufqR+cNDWc74WbhUdpVLqxQPbq6poWYhrEItd8X05axROLSPa9YrPHjc7PWyT5oKnOrpJCQ=="/>
                 <enclosure url="https://downloads.mailkin.app/Mailkin18-5.delta" sparkle:deltaFrom="5" length="879026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oH4eQ0SfMME4Giytko2zDpn0ml/HvHbuaWQ4b3gcF728eoq/QmsxeeLSJCqB21dosvDR1UuZO9oweJ77nl2oAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.4</title>
-            <pubDate>Sun, 06 Dec 2026 13:56:01 +0100</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<ul>
-  <li>If Mail is open when you install an update, Mailkin now reminds you to restart Mail afterwards. Mail stops using an extension that's updated while it runs.</li>
-  <li>The "Restart Mail to keep translating" card now appears reliably after an update.</li>
-</ul>
-]]></description>
-            <enclosure url="https://downloads.mailkin.app/Mailkin-1.1.4-17.dmg" length="8812793" type="application/octet-stream" sparkle:edSignature="DtD9pkkGWK83lHJR4Cj4P957+/EUBVFGD8tIcfOzUKxAk8A22169XNf7hykpx9ujfBsepobEUWKuuhrM8GiBCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://downloads.mailkin.app/Mailkin17-16.delta" sparkle:deltaFrom="16" length="148790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YcBkhaqrF5uj/FqbZ3ZjhW7ud4J1ANdhhpZ8/mC9dFFQfl329wspiiv6hJ+QREmEkXZAz6KMTCkBHpfMbuZYBg=="/>
-                <enclosure url="https://downloads.mailkin.app/Mailkin17-15.delta" sparkle:deltaFrom="15" length="189718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="u1O4NhVuMRLLuAX6njf8RKW9kyL/ioymqyZPTOshAcydZP0DYfrXI5r7G3ZQR7dHZ8V76x7HapG3MAXXzTL5DA=="/>
-                <enclosure url="https://downloads.mailkin.app/Mailkin17-12.delta" sparkle:deltaFrom="12" length="628534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rIdhF6W9ZIqJUbVtcSBgWjBVFZh8rfOXfl5c3LlkAf4CIemMqUtOM3X4gCCjOSo9RyFcD0DODgYWtxXBlfNEAA=="/>
-                <enclosure url="https://downloads.mailkin.app/Mailkin17-5.delta" sparkle:deltaFrom="5" length="838842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hxmBSAAu8XIpUqvb43ptFIub50KuEUffrkjScKBFAWj6j9Dw29GcEmtxQiqSPQqowrOwEdp8JKv8xwLg7ncQCg=="/>
             </sparkle:deltas>
         </item>
     </channel>
