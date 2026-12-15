@@ -37,6 +37,8 @@ Not in this round: AppAddict (Lou Plummer is on hiatus; write in January), The S
 
 ### E1 Michael Tsai
 
+**To:** mjt@mjtsai.com
+
 **Subject:** A MailKit security handler that translates email (write-up)
 
 > Hi Michael,
@@ -54,6 +56,8 @@ Not in this round: AppAddict (Lou Plummer is on hiatus; write in January), The S
 > Dmitry Skorinko
 
 ### E2 TidBITS
+
+**To:** ace@tidbits.com
 
 **Subject:** Mailkin: Apple Mail translates whole emails, on the Mac
 
@@ -80,6 +84,8 @@ Not in this round: AppAddict (Lou Plummer is on hiatus; write in January), The S
 
 ### E3 MacStories
 
+**To:** voorhees@macstories.net
+
 **Subject:** Mailkin: a MailKit extension that translates email in place (key inside)
 
 > Hi John,
@@ -100,6 +106,8 @@ Not in this round: AppAddict (Lou Plummer is on hiatus; write in January), The S
 > Dmitry Skorinko
 
 ### E4 Six Colors
+
+**To:** jsnell@sixcolors.com
 
 **Subject:** Apple's Translation framework, filling a gap in Apple's own Mail
 
@@ -124,6 +132,8 @@ Not in this round: AppAddict (Lou Plummer is on hiatus; write in January), The S
 
 ### E5 MacSparky
 
+**To:** desk@macsparky.com
+
 **Subject:** For people who get email in other languages: Mailkin for Apple Mail
 
 > Hi David,
@@ -143,6 +153,8 @@ Not in this round: AppAddict (Lou Plummer is on hiatus; write in January), The S
 > Dmitry Skorinko
 
 ### E6 Cult of Mac
+
+**To:** reviews@cultofmac.com
 
 **Subject:** Review key: Mailkin translates whole emails inside Apple Mail
 
@@ -164,6 +176,8 @@ Not in this round: AppAddict (Lou Plummer is on hiatus; write in January), The S
 > Dmitry Skorinko
 
 ### E7 News tip lines
+
+**To:** tips@9to5mac.com · news@appleinsider.com · MacRumors: form https://www.macrumors.com/share.php (or tips@macrumors.com, subject "MacRumors Submission") · The Mac Observer: form https://www.macobserver.com/contact/
 
 For 9to5Mac, AppleInsider, MacRumors and The Mac Observer. In a form, paste the body and use the subject as the title.
 
@@ -187,6 +201,8 @@ For 9to5Mac, AppleInsider, MacRumors and The Mac Observer. In a form, paste the 
 
 ### E8 Birchtree (Mastodon)
 
+**To:** Mastodon @matt_birchler@mastodon.social (no email)
+
 Fits Mastodon's 500 characters. A public reply or mention, since he lists no email.
 
 > @matt_birchler Hi Matt, I'm an indie Mac developer. I made Mailkin, an Apple Mail extension that translates whole emails in place, on-device (Mail itself only translates selected text). If you'd like to try it, I'll gladly send a license key. 44-second demo: https://youtu.be/wtt0iVin7iQ
@@ -198,6 +214,8 @@ Fits Mastodon's 500 characters. A public reply or mention, since he lists no ema
 Written by Claude, not read by a native speaker. iFun and appgefahren are addressed with "ihr", the others with "Sie".
 
 ### D1 iFun.de
+
+**To:** ifun.de@gmail.com
 
 **Betreff:** Mailkin: Apple Mail übersetzt ganze E-Mails, direkt auf dem Mac
 
@@ -223,6 +241,8 @@ Written by Claude, not read by a native speaker. iFun and appgefahren are addres
 
 ### D2 appgefahren.de
 
+**To:** support@appgefahren.de
+
 **Betreff:** Neue Mac-App: Mailkin übersetzt ganze E-Mails in Apple Mail
 
 > Hallo zusammen,
@@ -245,6 +265,8 @@ Written by Claude, not read by a native speaker. iFun and appgefahren are addres
 > Dmitry Skorinko
 
 ### D3 Macwelt
+
+**To:** redaktion@macwelt.de
 
 **Betreff:** Apple Mail übersetzt keine ganzen E-Mails. Diese Erweiterung schon, direkt auf dem Mac
 
@@ -271,6 +293,8 @@ Written by Claude, not read by a native speaker. iFun and appgefahren are addres
 
 ### D4 Mac & i
 
+**To:** form https://www.heise.de/mac-and-i/kontakt/ (no email)
+
 Goes into the form "der Redaktion etwas mitteilen". The technical angle comes first.
 
 **Betreff:** MailKit-Erweiterung übersetzt E-Mails lokal auf dem Mac, über den Security-Handler
@@ -291,6 +315,8 @@ Goes into the form "der Redaktion etwas mitteilen". The technical angle comes fi
 > Dmitry Skorinko
 
 ### D5 Mac Life
+
+**To:** news@maclife.de
 
 **Betreff:** Mailkin: Apple Mail übersetzt ganze E-Mails, direkt auf dem Mac
 
@@ -314,6 +340,8 @@ Goes into the form "der Redaktion etwas mitteilen". The technical angle comes fi
 > Dmitry Skorinko
 
 ### D6 apfelpage.de
+
+**To:** support@apfelpage.de
 
 **Betreff:** App-Tipp: Mailkin übersetzt ganze E-Mails in Apple Mail auf dem Mac
 

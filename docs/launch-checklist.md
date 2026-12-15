@@ -83,16 +83,16 @@ Copy this block into each day below, or just do it alongside.
 ## Wed 9 Dec — press, tier 1
 
 - [x] Publish the technical post on the site: https://mailkin.app/blog/apple-mail-translation-mailkit/ (15 Dec; list page at /blog/, linked from the footer).
-- [ ] Issue press keys as needed: `node tools/comp-key.mjs --env live --outlet "…" --email …` in `~/Workers/license-worker`. Send the key in the pitch itself, not on request.
-- [ ] Pitch, one personal email each, one line on why this writer: TidBITS, MacStories (John Voorhees), AppAddict (Lou Plummer), Birchtree (Matt Birchler), MacSparky (David Sparks), The Sweet Setup.
-- [ ] Michael Tsai: send the technical post, not a pitch.
-- [ ] News tip lines: 9to5Mac, MacRumors, AppleInsider, Cult of Mac, The Mac Observer, Six Colors. Note "embargo-free, launching 14 Dec".
-- [ ] Log every send in the tracker (channel, date, link, status).
+- [x] Issue press keys as needed: `node tools/comp-key.mjs --env live --outlet "…" --email …` in `~/Workers/license-worker`. Send the key in the pitch itself, not on request. (10 keys issued 15 Dec; the filled emails are in `~/Mailkin/launch-assets/press/`, outside this public repo.)
+- [x] Pitch, one personal email each, one line on why this writer: TidBITS, MacStories (John Voorhees), AppAddict (Lou Plummer), Birchtree (Matt Birchler), MacSparky (David Sparks), The Sweet Setup. (Sent 15 Dec: TidBITS, MacStories, MacSparky, Six Colors by email, Birchtree on Mastodon. AppAddict waits for January, The Sweet Setup dropped.)
+- [x] Michael Tsai: send the technical post, not a pitch. (Sent 15 Dec.)
+- [x] News tip lines: 9to5Mac, MacRumors, AppleInsider, Cult of Mac, The Mac Observer, Six Colors. Note "embargo-free, launching 14 Dec". (Sent 15 Dec, without the embargo note.)
+- [x] Log every send in the tracker (channel, date, link, status). (Status column in press-contacts.md.)
 - [ ] Daily routine.
 
 ## Thu 10 Dec — press, regional and creators
 
-- [ ] German: appgefahren.de, iFun.de, Macwelt, Mac & i, apfelpage.de, Mac Life (German pitch, du/Sie as each outlet uses).
+- [x] German: appgefahren.de, iFun.de, Macwelt, Mac & i, apfelpage.de, Mac Life (German pitch, du/Sie as each outlet uses). (Sent 15 Dec.)
 - [ ] Other languages whose pitch has had a native read: MacGeneration, Mac4Ever, Consomac; AAPL Ch., Gigazine; sspai, appinn; SaggiaMente, iSpazio, Macitynet; Applesfera, Hipertextual; MacMagazine.
 - [ ] YouTube and podcasts (key + 30 s cut, no ask beyond "try it"): Stephen Robles, MacVince, Christopher Lawley, Brandon Butch, Andrew Ethan Zeng, Keep Productive, ScreenCastsOnline, Mac Power Users, AppStories.
 - [ ] Last app release before launch if you have one pending. From Sat 12 Dec, ship only crash fixes.
