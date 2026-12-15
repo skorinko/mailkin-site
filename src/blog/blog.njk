@@ -1,0 +1,16 @@
+---
+title: "Blog: Building Mailkin | Mailkin"
+description: "Notes from building Mailkin, a Mail extension that translates email inside Apple Mail on the Mac: MailKit, Apple's Translation framework and what I learned."
+h1: Blog
+schema: []
+layout: base.njk
+---
+<article class="doc">
+  <h1>Blog</h1>
+  <p class="answer">Notes from building Mailkin: how it works inside Apple Mail and what I learned on the way.</p>
+  <div class="cards-links">
+    {%- for post in collections.post | reverse %}{% if post.data.short %}
+    <a href="{{ post.url }}"><strong>{{ post.data.h1 or post.data.title }}</strong><span>{{ post.data.published | localDate("en") }} · {{ post.data.description }}</span></a>
+    {%- endif %}{% endfor %}
+  </div>
+</article>
