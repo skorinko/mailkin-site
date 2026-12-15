@@ -82,7 +82,7 @@ Copy this block into each day below, or just do it alongside.
 
 ## Wed 9 Dec — press, tier 1
 
-- [ ] Publish the technical post on the site (ask Claude to add the page).
+- [x] Publish the technical post on the site: https://mailkin.app/blog/apple-mail-translation-mailkit/ (15 Dec; list page at /blog/, linked from the footer).
 - [ ] Issue press keys as needed: `node tools/comp-key.mjs --env live --outlet "…" --email …` in `~/Workers/license-worker`. Send the key in the pitch itself, not on request.
 - [ ] Pitch, one personal email each, one line on why this writer: TidBITS, MacStories (John Voorhees), AppAddict (Lou Plummer), Birchtree (Matt Birchler), MacSparky (David Sparks), The Sweet Setup.
 - [ ] Michael Tsai: send the technical post, not a pitch.
