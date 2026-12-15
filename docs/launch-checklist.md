@@ -68,7 +68,7 @@ Copy this block into each day below, or just do it alongside.
 
 ## Tue 8 Dec — Product Hunt draft and first directories
 
-- [ ] Create the Product Hunt post as a draft and **schedule it for Tue 15 Dec, 00:01 PT**. Fill tagline, description, 3 launch tags, pricing "Free options", logo, gallery (3+ images), video, first comment. Link: `utm_source=producthunt`.
+- [x] Create the Product Hunt post as a draft and **schedule it for Thu 17 Dec, 00:01 PT** (moved from Tue 15 Dec; scheduled on 15 Dec, launch ID 1364048). Fill tagline, description, 3 launch tags, pricing "Free options", logo, gallery (3+ images), video, first comment. Link: `utm_source=producthunt`.
 - [ ] From the pre-launch dashboard, start a Forums thread saying what's coming on 15 Dec, and grab the launch link and badge.
 - [x] AlternativeTo listing (alternative to Mate Translate, DeepL, Google Translate, Mailbutler, Microsoft Translator). Submitted 7 Dec; once approved, add it as an alternative on those apps' pages.
 - [x] MacUpdate and Softpedia Mac submissions. (Submitted 7 Dec.)
@@ -112,7 +112,7 @@ Copy this block into each day below, or just do it alongside.
 
 - [ ] On a clean Mac user account: download the DMG from the site, install, enable the extension, translate an email, buy with a real card, activate, refund yourself in Paddle.
 - [ ] Open every tracked link once; check PostHog "Mailkin launch" dashboard shows each `utm_source`.
-- [ ] Check the PH draft preview: images, video, links, first comment, time 00:01 PT on 15 Dec.
+- [ ] Check the PH draft preview: images, video, links, first comment, time 00:01 PT on 17 Dec.
 - [ ] Write the Mon posts (Mastodon, Bluesky, X, LinkedIn, r/macapps App Pile entry) as drafts with the 10 s clip.
 - [ ] Re-read saved-replies.md so the answers are in your head.
 - [ ] Daily routine.
@@ -135,7 +135,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] Reply to every comment on every post within 15 minutes until evening. Upvote helpful comments in your thread; don't downvote critics, answer them.
 - [ ] 22:00 check the PH post is still scheduled for 00:01 PT tomorrow.
 
-## Tue 15 Dec — Product Hunt day (live 09:01 CET)
+## Thu 17 Dec — Product Hunt day (live 09:01 CET; moved from Tue 15 Dec)
 
 - [ ] 09:01 Check the post is live and your maker comment is pinned at the top.
 - [ ] 09:05 Ask Claude to add the Product Hunt badge to mailkin.app for the day.
@@ -144,7 +144,7 @@ Copy this block into each day below, or just do it alongside.
 - [ ] All day: answer every PH comment within 10 minutes, with something specific. Upvote good questions in your thread.
 - [ ] 13:00 Post a short update comment on PH (a fact, a fix, or a feature people asked for today).
 - [ ] 18:00 Second social post (a screenshot or a comment from today), not a vote request.
-- [ ] Stay reachable until 09:00 CET Wed (end of PH day at 00:00 PT). Last pass of replies before bed.
+- [ ] Stay reachable until 09:00 CET Fri (end of PH day at 00:00 PT). Last pass of replies before bed.
 - [ ] Log the day's numbers in the tracker.
 
 ## Wed 16 Dec — Show HN
