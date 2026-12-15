@@ -1,0 +1,9 @@
+---
+layout: base.njk
+---
+<article class="doc post">
+  <h1>{{ h1 or title }}</h1>
+  <p class="byline">{{ site.author }} · <time datetime="{{ published }}">{{ published | localDate("en") }}</time>{% if readingTime %} · {{ readingTime }} min read{% endif %}</p>
+  {{ content | safe }}
+</article>
+{% include "band.njk" %}

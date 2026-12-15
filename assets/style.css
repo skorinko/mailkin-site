@@ -141,3 +141,31 @@ footer .wrap { flex-direction: column; }
 .badges img { width: auto; display: inline-block; vertical-align: middle; margin: 4px 8px; }
 .doc .badges { text-align: left; }
 .doc .badges a:first-child img { margin-left: 0; }
+
+/* Blog posts: a narrower reading column, code blocks, the MIME pipeline list. */
+.post { max-width: 760px; margin-left: auto; margin-right: auto; }
+.post p, .post li { font-size: 17px; line-height: 1.65; }
+.post .answer { font-size: 19px; line-height: 1.55; }
+.post .byline { color: var(--muted); font-size: 14px; margin: -4px 0 22px; }
+.post h2 { font-size: 24px; margin: 40px 0 10px; }
+.post h3 { color: var(--ink); font-size: 18px; margin: 26px 0 6px; }
+.post-media { margin: 26px 0 8px; }
+.post-media video { width: 100%; height: auto; display: block; border-radius: 12px; background: var(--peach); }
+.post-media figcaption { color: var(--muted); font-size: 14px; text-align: center; margin-top: 8px; }
+.post pre { background: #1e1714; color: #f6ece8; border-radius: 12px; padding: 16px 18px; margin: 18px 0 22px; overflow-x: auto; font-size: 13.5px; line-height: 1.55; }
+.post pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+.post code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.88em; background: var(--peach); padding: 1px 5px; border-radius: 5px; }
+.post ol.pipeline { counter-reset: step; list-style: none; padding: 0; margin: 18px 0 22px; }
+.post ol.pipeline li { counter-increment: step; position: relative; padding: 9px 12px 9px 46px; margin: 0; border-left: 2px solid var(--line); font-size: 16px; }
+.post ol.pipeline li::before { content: counter(step); position: absolute; left: -13px; top: 8px; width: 24px; height: 24px; border-radius: 50%; background: var(--coral-deep); color: #fff; font-size: 13px; font-weight: 600; text-align: center; line-height: 24px; }
+.post .quirks { background: var(--peach); border: 1px solid var(--line); border-left: 4px solid var(--coral); border-radius: 12px; padding: 16px 20px 14px; margin: 22px 0 26px; }
+.post .quirks p { margin: 0 0 10px; font-size: 16px; line-height: 1.6; }
+.post .quirks ol { margin: 0; padding-left: 1.3em; }
+.post .quirks li { font-size: 16px; line-height: 1.6; margin: 0 0 8px; }
+.post .quirks li::marker { color: var(--coral-deep); font-weight: 700; }
+.post pre .tok-comment { color: #a8958c; font-style: italic; }
+.post pre .tok-string { color: #f5b78a; }
+.post pre .tok-keyword { color: #ff8f73; }
+.post pre .tok-type { color: #9fd3c7; }
+.post pre .tok-number { color: #e6c07b; }
+.post pre .tok-func { color: #ffd9a0; }

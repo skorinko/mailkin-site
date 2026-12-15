@@ -2,6 +2,7 @@
 // Files served as they are: assets/, appcast.xml (Sparkle update feed, written by mailkin/scripts/release-direct.sh),
 // CNAME, and static/ (copied to the site root).
 import site from "./src/_data/site.js";
+import { highlight } from "./lib/highlight-swift.js";
 
 const strip = (html) => String(html).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 
@@ -80,6 +81,8 @@ function jsonld({ locale, t, title, description, url, schema = [], faq, crumbs, 
 }
 
 export default function (cfg) {
+  // Blog posts: colour ```swift code blocks at build time (lib/highlight-swift.js).
+  cfg.amendLibrary("md", (md) => md.set({ highlight }));
   cfg.addPassthroughCopy("assets");
   cfg.addPassthroughCopy("appcast.xml");
   cfg.addPassthroughCopy("CNAME");
