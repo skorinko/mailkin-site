@@ -5,7 +5,7 @@ Ready-to-send texts for the "other languages" outlets in [press-contacts.md](pre
 **Before sending**
 
 - **No native speaker has read these texts.** They were written by Claude. Dmitry lives in Spain, so the Spanish ones are the easiest to check yourself.
-- `KEY` stands for the outlet's press license key. Keys are not in this file and must never be put here; this is a public repository.
+- `KEY` stands for the outlet's press license key. Keys were issued on 16 Dec 2026 and are in `~/Mailkin/launch-assets/press/press-emails-other-languages-with-keys.md`, outside this public repository. Never put a key in this file.
 - Routes were re-read on the outlets' own pages on 16 Dec 2026 (GIGAZINE's form page refused the automated check, so open it by hand).
 - The button name in each text is the one the app shows in that language (Déverrouiller, Sblocca, Desbloquear, ロックを解除).
 - Send one at a time, attach nothing, and log each send in press-contacts.md.
