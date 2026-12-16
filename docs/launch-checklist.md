@@ -129,8 +129,9 @@ Copy this block into each day below, or just do it alongside.
 ## Mon 14 Dec — social and the r/macapps App Pile
 
 - [ ] Make the YouTube video public.
-- [ ] 10:00 Mastodon post with the 10 s clip (#MacApps #AppleMail #IndieDev #macOS), pin it.
-- [ ] 10:15 Bluesky, X, LinkedIn, same clip, pinned where possible.
+- [x] 10:00 Mastodon post with the 10 s clip (#MacApps #AppleMail #IndieDev #macOS), pin it. (Posted 16 Dec.)
+- [x] 10:15 Bluesky and X, same clip, pinned where possible. (Posted 16 Dec.)
+- [ ] LinkedIn post, same clip (text in launch-kit.md › Social posts).
 - [ ] 15:00 r/macapps: entry in the December **App Pile** megathread (not a main-feed post; the account is too new). Labels Problem, Comparison, Pricing; copy in launch-kit.md, rewritten in your words.
 - [ ] Reply to every comment on every post within 15 minutes until evening. Upvote helpful comments in your thread; don't downvote critics, answer them.
 - [ ] 22:00 check the PH post is still scheduled for 00:01 PT tomorrow.
