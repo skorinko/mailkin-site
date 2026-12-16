@@ -101,7 +101,7 @@ Copy this block into each day below, or just do it alongside.
 ## Fri 11 Dec — remaining listings
 
 - [x] SaaSHub: submitted 10 Dec.
-- [ ] SaaSHub: after the approval email, verify the product so it shows on competitors' pages.
+- [x] SaaSHub: after the approval email, verify the product so it shows on competitors' pages. (Done 16 Dec: it appears on competitors' pages.)
 - [ ] Slant, Indie Apps Catalog.
 - [ ] awesome-mac pull request.
 - [ ] Uneed and Peerlist Launchpad: schedule for launch week.
@@ -128,7 +128,7 @@ Copy this block into each day below, or just do it alongside.
 
 ## Mon 14 Dec — social and the r/macapps App Pile
 
-- [ ] Make the YouTube video public.
+- [x] Make the YouTube video public. (Public since 16 Dec.)
 - [x] 10:00 Mastodon post with the 10 s clip (#MacApps #AppleMail #IndieDev #macOS), pin it. (Posted 16 Dec.)
 - [x] 10:15 Bluesky and X, same clip, pinned where possible. (Posted 16 Dec.)
 - [ ] LinkedIn post, same clip (text in launch-kit.md › Social posts).
