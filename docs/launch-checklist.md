@@ -93,7 +93,8 @@ Copy this block into each day below, or just do it alongside.
 ## Thu 10 Dec — press, regional and creators
 
 - [x] German: appgefahren.de, iFun.de, Macwelt, Mac & i, apfelpage.de, Mac Life (German pitch, du/Sie as each outlet uses). (Sent 15 Dec.)
-- [ ] Other languages whose pitch has had a native read: MacGeneration, Mac4Ever, Consomac; AAPL Ch., Gigazine; sspai, appinn; SaggiaMente, iSpazio, Macitynet; Applesfera, Hipertextual; MacMagazine. (Japanese, mainland-China, Taiwan and Hong Kong outlets sent 15 Dec, see press-contacts.md; the rest still open.)
+- [x] Other languages whose pitch has had a native read: MacGeneration, Mac4Ever, Consomac; AAPL Ch., Gigazine; sspai, appinn; SaggiaMente, iSpazio, Macitynet; Applesfera, Hipertextual; MacMagazine. (Japanese, mainland-China, Taiwan and Hong Kong outlets sent 15 Dec, see press-contacts.md; the rest still open.) (Sent 16 Dec without a native read: MacGeneration, Mac4Ever, Consomac, GIGAZINE, SaggiaMente, iSpazio, Macitynet, Applesfera, Hipertextual, MacMagazine; AAPL Ch. and sspai on 15 Dec. Texts in press-emails-other-languages.md.)
+- [ ] appinn: forum self-post. First check their rule for products over 100 yuan (高级推广 tag) and read their advice for developers; draft in press-emails-other-languages.md › A1.
 - [ ] YouTube and podcasts (key + 30 s cut, no ask beyond "try it"): Stephen Robles, MacVince, Christopher Lawley, Brandon Butch, Andrew Ethan Zeng, Keep Productive, ScreenCastsOnline, Mac Power Users, AppStories.
 - [ ] Last app release before launch if you have one pending. From Sat 12 Dec, ship only crash fixes.
 - [ ] Daily routine.
