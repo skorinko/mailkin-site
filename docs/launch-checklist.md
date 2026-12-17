@@ -149,11 +149,11 @@ Copy this block into each day below, or just do it alongside.
 - [ ] Stay reachable until 09:00 CET Fri (end of PH day at 00:00 PT). Last pass of replies before bed.
 - [ ] Log the day's numbers in the tracker.
 
-## Wed 16 Dec — Show HN
+## Thu 17 Dec — Show HN (moved from Wed 16 Dec)
 
 - [ ] Morning: answer any PH comments from overnight.
-- [ ] 14:30 Submit Show HN with the clean URL `https://mailkin.app/` and your own title starting with "Show HN:" (written by hand).
-- [ ] 14:31 Post your hand-written first comment right away (backstory, what's different, macOS 26 requirement), with the link to the technical post.
+- [x] 14:30 Submit Show HN with the clean URL `https://mailkin.app/` and your own title starting with "Show HN:" (written by hand).
+- [x] 14:31 Post your hand-written first comment right away (backstory, what's different, macOS 26 requirement), with the link to the technical post.
 - [ ] Don't share the HN link asking for votes anywhere. A plain "I posted on HN" is fine later, without a link.
 - [ ] Stay on the thread 5–6 hours. Answer every comment calmly, concede valid points, no arguing about macOS 26 or pricing beyond the saved replies.
 - [ ] If it gets no traction by evening: don't repost. You can email hn@ycombinator.com once to ask about the second-chance pool.
