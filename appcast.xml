@@ -3,6 +3,127 @@
     <channel>
         <title>Mailkin</title>
         <item>
+            <title>1.1.12</title>
+            <pubDate>Mon, 21 Dec 2026 21:55:49 +0100</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.1.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>.sparkle-installed-version, .sparkle-installed-version ~ * { display: none; } h3 { margin: 1em 0 0.3em; } h3:first-of-type { margin-top: 0; } ul { margin-top: 0; }</style>
+<h3>1.1.12</h3>
+<ul>
+  <li>When Mailkin crashes or stops responding, it now sends Apple's crash report along with its anonymous usage statistics, so these problems can be found and fixed sooner. Like the rest of the statistics, it never includes any of your email, and it's only sent while "Share anonymous usage statistics" is on.</li>
+</ul>
+<span data-sparkle-version="25"></span>
+<h3>1.1.11</h3>
+<ul>
+  <li>When a translation takes a few seconds longer, the banner now says the email will update by itself, and after 20 seconds that it's taking longer than usual.</li>
+  <li>A translation that doesn't finish now stops after a minute with "Couldn't translate in time" and a way to try again, instead of showing "Translating…" for up to ten minutes.</li>
+  <li>Mailkin prepares Apple's translation models when Mail starts, so the first email translates faster.</li>
+  <li>Copy Diagnostics now includes a live translation test and recent activity, without any of the email's text, to make support requests easier to solve.</li>
+</ul>
+<span data-sparkle-version="24"></span>
+<h3>1.1.10</h3>
+<ul>
+  <li>Some emails sent from Apple Mail, such as out-of-office replies, are now translated in the version Mail displays. Before, they could stay in the original language under a "Translated" banner.</li>
+</ul>
+<span data-sparkle-version="23"></span>
+<h3>1.1.9</h3>
+<ul>
+  <li>Emails that come with both a formatted and a plain-text version are now translated in both, so they read translated however Mail shows them.</li>
+  <li>Plain-text emails keep their line breaks: greetings, names and short lines no longer run together in the translation, and Chinese and Japanese text is joined without stray spaces.</li>
+  <li>Replying to or forwarding a translated email no longer quotes Mailkin's banner.</li>
+  <li>On macOS versions where opening Mailkin's options crashes Mail (an Apple bug), Mailkin notices and stops offering that button until macOS is updated.</li>
+</ul>
+<span data-sparkle-version="22"></span>
+<h3>1.1.8</h3>
+<ul>
+  <li>When Mail needs a restart after an update, just quit it: Mailkin now opens it again for you. This replaces the "Quit and Reopen Mail" button, which didn't work.</li>
+</ul>
+<span data-sparkle-version="21"></span>
+<h3>1.1.7</h3>
+<ul>
+  <li>When an email can't be translated because its language isn't downloaded yet, Mailkin now says so, both above the email and in Options, and Options takes you to the download.</li>
+  <li>Options now shows its longer messages in full, such as why a very long email wasn't translated and what to choose instead.</li>
+  <li>The choices and buttons in Options are no longer cut off in languages with longer words, such as German and French.</li>
+</ul>
+<span data-sparkle-version="20"></span>
+<h3>1.1.6</h3>
+<ul>
+  <li>Languages you downloaded with an earlier version of Mailkin, or in System Settings, now count as ready right away, without downloading them again.</li>
+  <li>Mailkin waits longer before saying a language download is taking longer than usual, since some downloads on macOS 27.2 take several minutes.</li>
+</ul>
+<span data-sparkle-version="19"></span>
+<span data-sparkle-version="18"></span>
+<h3>1.1.5</h3>
+<ul>
+  <li>Language downloads now ask macOS for exactly the translation models Mailkin uses, so a finished download is recognised.</li>
+  <li>A download that takes much longer than usual no longer spins forever: Mailkin says so and offers Try Again.</li>
+  <li>Check Setup can copy a short diagnostics report to send to support.</li>
+</ul>
+<span data-sparkle-version="17"></span>
+<h3>1.1.4</h3>
+<ul>
+  <li>If Mail is open when you install an update, Mailkin now reminds you to restart Mail afterwards. Mail stops using an extension that's updated while it runs.</li>
+  <li>The "Restart Mail to keep translating" card now appears reliably after an update.</li>
+</ul>
+<span data-sparkle-version="16"></span>
+<h3>1.1.3</h3>
+<ul>
+  <li>Got a license key? Enter it any time with Mailkin › Enter License Key… in the menu bar, even before your free translations run out.</li>
+  <li>Already unlocked? The same menu item lets you enter a different key.</li>
+</ul>
+<span data-sparkle-version="15"></span>
+<h3>1.1.2</h3>
+<ul>
+  <li>Mail stays quick even when your Mac is very busy: if a translation takes too long, Mail shows the email right away and the translation appears as soon as it's ready.</li>
+  <li>If an update leaves Mailkin paused in Mail, the app now tells you and asks you to restart Mail.</li>
+  <li>Settings no longer says an installed language isn't downloaded.</li>
+  <li>Closing Mailkin's window now quits the app. Translation in Mail keeps working.</li>
+  <li>License and update settings now appear in your language.</li>
+  <li>Anonymous usage statistics (Settings › Privacy) now also include which features you use and how many emails were translated. Never your emails. You can turn them off there.</li>
+</ul>
+<span data-sparkle-version="14"></span>
+<span data-sparkle-version="13"></span>
+<span data-sparkle-version="12"></span>
+<h3>1.0.8</h3>
+<ul>
+  <li>Choose per language whether Mailkin translates automatically, only when you ask, or never.</li>
+  <li>The Options popup now fits on one page and saves as soon as you click.</li>
+  <li>Settings has a Feedback section, with a quick way to send us a note.</li>
+  <li>Signed emails are left untouched, and quoted replies are detected more precisely.</li>
+  <li>New in Settings › Privacy: share anonymous usage statistics (the app version and a random ID, at most once a day). You can turn it off there.</li>
+</ul>
+<span data-sparkle-version="11"></span>
+<span data-sparkle-version="10"></span>
+<span data-sparkle-version="9"></span>
+<span data-sparkle-version="8"></span>
+<span data-sparkle-version="7"></span>
+<span data-sparkle-version="6"></span>
+<h3>1.0.2</h3>
+<ul>
+  <li>Settings has a new Feedback section, with a quick way to send us a note.</li>
+  <li>Small improvements under the hood.</li>
+</ul>
+<span data-sparkle-version="5"></span>
+<span data-sparkle-version="4"></span>
+<span data-sparkle-version="3"></span>
+<h3>1.0.1</h3>
+<ul>
+  <li>Mailkin can now be downloaded from mailkin.app.</li>
+  <li>The one-time purchase is now called Mailkin Translator Lifetime. It unlocks unlimited translation.</li>
+  <li>Mailkin checks for new versions and offers to install them. To do that, it opens at login in the background, without a window; you can turn this off in Settings › Updates.</li>
+</ul>
+]]></description>
+            <enclosure url="https://downloads.mailkin.app/Mailkin-1.1.12-26.dmg" length="9183880" type="application/octet-stream" sparkle:edSignature="LeOyEHsGaUeVf4KnipnDju4H2iWBDsQnYRiTfTUc4EHA8O8JTAUlsruvv4fjj6mipIrz+6sONPp6r9l6p4OyDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://downloads.mailkin.app/Mailkin26-25.delta" sparkle:deltaFrom="25" length="376050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FmoVdVJy+jV+6+FeLz3IN+7uCpCT5t6tDGaf1av/kUI5L8fagjMGnZiMPufEAQhhoaq1Yn04mq4Z9r9d9W8nDg=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin26-24.delta" sparkle:deltaFrom="24" length="562202" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KsfPsdzSSyExGW8vTR9RiiYe0VgRyHu0wXANKtvM9copmqUNfSyJEPRcMhjllw2LSpuFBsjnoRsakzbk5sDVBQ=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin26-23.delta" sparkle:deltaFrom="23" length="591022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mBQIeFm2p0tNRGBDwlwadDLTPqdIgTsTFpRmnCuCci0w8SCdY0iwgQfkZS5sLSiyzxq1EFbRWs5B5+7I9+1SCA=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin26-22.delta" sparkle:deltaFrom="22" length="649734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FjQ1+XToqzBLOD9lvJuNf0hPZMmRJIC1cogJdeDhedN3SyBJHm2RUJwlplFOQgO4XLkB7eKMHbgaCYexNEDJBQ=="/>
+                <enclosure url="https://downloads.mailkin.app/Mailkin26-21.delta" sparkle:deltaFrom="21" length="690838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+BdtWb8djl4VnQiSxMmosrFSXmS+zSESva8i9n22xNq+/DVq9WCgpopsEIwVxXgp+goOZMd+sHjWP9+vk1a3CQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.11</title>
             <pubDate>Sat, 19 Dec 2026 14:35:43 +0100</pubDate>
             <sparkle:version>25</sparkle:version>
